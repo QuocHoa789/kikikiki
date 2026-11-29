@@ -1,0 +1,3849 @@
+0x7	Value
+0x8	Vocan
+0x11	FindFirstChild
+0x12	Fishman Karate
+0x13	Desert Officer
+0x14	Fishman Raider
+0x15	EhDqr5LnQXuvI
+0x16	Disable Notify
+0x17	FishingRequest
+0x18	FishReplicated
+0x1A	NwujKKTYnuJm
+0x1C	Eu7XL1O5FmIux
+0x24	ForgottenQuest
+0x25	BaseAtmosphere
+0x26	Barista Cousin
+0x27	Farm Rip Indra
+0x28	No Clip Ship
+0x29	FarmGodChalice
+0x2B	Grand Devotee
+0x2C	GtwbdySelNwQj
+0x2D	Grand Brigade
+0x2E	GtKCJfGHZYxpz
+0x33	Big
+0x34	Ltl3OmUrIs8f
+0x35	EmberTemplate
+0x36	Dgc4mJA0DZFSMT
+0x37	Gqvbq6wmMSbfx
+0x39	- No fruit.
+
+0x3D	Yama
+0x3E	Electric Claw
+0x3F	FlamingoAccess
+0x40	Nj1PDXUH2S5n
+0x41	GlobalShadows
+0x42	LlGV2rIvKD7B
+0x45	Buy
+0x48	NcAy0QeetFqP
+0x50	LeftLowerArm
+0x51	LeftUpperArm
+0x52	EaS93rUSAaBDi
+0x53	Ld5LZbbddoCz
+0x54	NewMinimizer
+0x59	Galley Pirate
+0x5A	God's Chalice
+0x62	Yeti
+0x65	Gg1357GjRWrms
+0x66	Spy Leviathan : 
+0x68	Auto Hop Server with time
+0x69	Auto Collect Mirage Chest
+0x6B	Bet
+0x6F	SimulationRadius
+0x7C	Day
+0x7E	GetQuestPoint
+0x7F	GetAttributes
+0x80	GetAllTargets
+0x81	Submerged Island
+0x82	UserInputService
+0x83	IevUXwEr5gRGl
+0x84	24NOADMIN
+0x85	GetSpawnPoint
+0x91	SpeedBoat
+0x92	Spin-Spin
+0x93	SpotLight
+0x9A	SwordName
+0x9B	Swan Room
+0xA4	lookVector
+0xA5	loadstring
+0xA6	SendHitsToServer
+0xA7	Shark Rod
+0xA8	Shell Rod
+0xA9	Select Sea Level
+0xAC	Useskills
+0xAD	SailBoats
+0xAE	Submerged
+0xAF	Soul Cane
+0xB0	Saddi ✅
+0xB1	Safe Mode
+0xB2	SafeModes
+0xB3	Sand-Sand
+0xB5	StopTween
+0xB6	SnowQuest
+0xB7	E8MfnbCnCQHv1
+0xB8	D8B0KJL3JJT3dX
+0xB9	WaterReflectance
+0xC0	os
+0xC8	Slingshot
+0xC9	qcq5dh1q6gtO
+0xCA	SlashTail
+0xD1	WildDares
+0xD2	SeaBeasts
+0xD3	SeaBeast1
+0xD4	Seriality
+0xD5	Segment10
+0xD6	SelectMob
+0xD8	0Tnnid6woDME
+0xDD	WeaponAssetCache
+0xE3	WalkSpeed
+0xE4	Waterfall
+0xE5	Workspace
+0xE6	Water Key
+0xE7	F6l5XMoxvls7gv
+0xE8	Wando ✅
+0xE9	WalkWater
+0xF3	Tween to Legendary Sword Dealer
+0x108	WedgePart
+0x119	0seblpuVckmX
+0x123	0teH2AoRkFii
+0x135	Head back to the Dojo to complete more tasks
+0x147	0hmJq0pZO0I7
+0x155	Volcanic Magnet
+0x162	mX9x61oPIOO2
+0x164	shouldRequestEntrance
+0x166	connect
+0x16B	cKtaWHEo442OZw
+0x16F	locate
+0x170	love u
+0x174	eJb2pX3oU9Zouh
+0x17B	2
+0x17C	fWi3VKs8I9AKH
+0x17D	fZUsvOkdRxcdw
+0x184	fZsUyxqbRCiJR
+0x186	hSYUFZEIBLqyy
+0x18E	fRBIbuDWNJAXE
+0x18F	oSQq2xpDjWsy
+0x192	q6GDBpXq5EdH
+0x197	oUaq6vM9tLj3
+0x1A0	mTxHcHprnrzE
+0x1A1	oTgWSn91OmA5
+0x1A3	gGNzo6fh16ifd4
+0x1AA	fJHCSFXYeJ1wm
+0x1AC	cEZHJd5gElG6gI
+0x1B1	4
+0x1B2	fClpcTiHTTTsQ
+0x1BE	QV6QofkOy5T5
+0x1C1	gearEsp
+0x1C2	getgenv
+0x1C3	gethook
+0x1C4	getinfo
+0x1C5	getsenv
+0x1C6	NOMOREHACK
+0x1C7	getfenv
+0x1C8	hNXjH4JZbjJq9
+0x1CF	NOOB2ADMIN
+0x1D0	gyAF4kyNSufmol
+0x1D1	checkinventory
+0x1D9	QG89BAKtxfyc
+0x1DA	esxcR0KP5p7ezq
+0x1DB	gxQ7l0p0kPS4T9
+0x1E1	fruitconcepts
+0x1E2	hCC2w7wu3o8PG
+0x1EB	eqNNlClAOuqKpX
+0x1EC	gkvc4ydTx1VKUg
+0x1ED	jD2EpHimm9GPx
+0x1EF	MarineGrandBrigade
+0x1F4	waves
+0x1F5	eltajHqcjzdlD8
+0x1F6	eiC1MGmAfSSJ9x
+0x201	gb5JkVepJ0DMIL
+0x206	Lime green
+0x207	cbbE6YgH9fiIBj
+0x208	hu0gC83S4YtvY
+0x209	js9w7E8TyLvEv
+0x20E	QvxwwhEoH7v3
+0x20F	hstOf1Evzc9xX
+0x211	NoClipShip
+0x213	Leviathan Segment
+0x216	by @real_kuri and @duybeo
+0x217	QualityLevel
+0x218	LookVector
+0x219	LowerTorso
+0x21A	Loading...
+0x21B	Lava Golem
+0x21C	Lab Puzzle
+0x222	QmDYXDAuygVt
+0x223	ggteTVlXSjoKCv
+0x224	Qm87IltXWvfP
+0x22B	ofE2eGUTiBkb
+0x231	can
+0x232	jwaOOeVgbDlff
+0x234	jhCxITYqBRtY6
+0x235	getconnections
+0x236	oi7R8sM8bCTu
+0x23D	gdjmFuOj4Pahxs
+0x23E	Leviathan1
+0x23F	ja7IMvQOejt9e
+0x240	LegenSword
+0x241	faRZ5rsF1mFz9
+0x24D	zero
+0x252	ESPGear
+0x255	Auto Summon Cake Prince
+0x256	Auto Dough King [Fully]
+0x257	Auto Done Bartilo Quest
+0x258	Auto Done Citizen Quest
+0x259	SUB2GAMERROBOT_RESET1
+0x25A	Auto Find Mirage Island
+0x25B	Auto Collect Dino Bones
+0x25C	DT_Uzoth
+0x25D	Auto Raid + Next Island
+0x26E	totopofgreattree
+0x26F	BypassTP
+0x277	Brazier1
+0x278	Brazier3
+0x279	Aimbot - Skills : False
+0x27A	Brazier2
+0x27B	S
+0x27C	Bringmob
+0x282	CheckPirateGrandBrigade
+0x29B	e9QM3sjiI3E6xO
+0x29C	g9AY2UaogL8zJ8
+0x2A5	BuyDrago
+0x2A6	BossDoor
+0x2A7	BossList
+0x2A8	BodyClip
+0x2A9	Bones : 
+0x2AA	Buy Buso
+0x2AB	Buy Soru
+0x2AC	Buy Pipe
+0x2AD	DummyMan
+0x2AE	FrozenTP
+0x2AF	BodyGyro
+0x2B0	Execute
+0x2B1	W
+0x2B2	Duration
+0x2B3	o8omviFbdZSJ
+0x2B4	o8c6Ni5stiEn
+0x2B5	BusuAura
+0x2C6	UpdateIslandMirageESP
+0x2C9	FindBoss
+0x2CA	Finished
+0x2CB	FishBoat
+0x2CC	Disabled
+0x2CD	Dialogue
+0x2CE	BerryEsp
+0x2CF	DinoBone
+0x2D0	DinoHood
+0x2D1	Linear
+0x2D2	BeltName
+0x2D3	f51UetpVUWj0B
+0x2D4	FishingQ
+0x2D6	GXt0gSVmXvNn07
+0x2D9	f4CdGAeUf4eHi
+0x2DA	o6xRnZsPoda0
+0x2DB	Don Swan
+0x2DC	DangerSc
+0x2DD	FarmBoss
+0x2DE	BasePart
+0x2DF	Daigrock
+0x2E0	Backpack
+0x2E1	FontSize
+0x2E2	NoClip
+0x2E3	Number
+0x2E4	Enemies
+0x2E5	Longma
+0x2E6	Locked
+0x2E7	LowCpu
+0x2E8	DangerLV
+0x2E9	EPIwmJEl4Fprvy
+0x2EA	Function
+0x2EB	Lvthan
+0x2EC	Enabled
+0x2ED	Normal
+0x2EE	h0CLMBxopwbwq
+0x2EF	Notify
+0x2F0	Farm Mob
+0x2F1	FVSqZQ39A718Z
+0x2F2	EImsQOgzk5y4Ib
+0x2F3	FV1ST5R1VM2KI
+0x2F4	f4zVKGIHSWXoT
+0x2F5	Q0TxFovWcLcY
+0x2F6	Electro
+0x2F7	Flower 2
+0x2F8	Flower 3
+0x2F9	Flower 1
+0x2FB	EHzfmPEJ5xgV2u
+0x2FC	GAG7hbebjo45s9
+0x302	HSv3NwlEevce1
+0x304	EOtImK6TK4IaqQ
+0x305	GAbCMMPmFMA3Ao
+0x308	LegenS
+0x309	j57vGoWkAwGV7
+0x30A	NextIs
+0x30B	FRrske5CM7quc
+0x30C	ENhp0dfjtQPvRQ
+0x30E	OT8eISRsbGcx
+0x30F	Q6NCNzlfnHOV
+0x310	Q5EXjFGOFAVg
+0x311	Gorilla
+0x312	Gas-Gas
+0x31F	ExitTeleporter
+0x320	AutoAttackDoughKing
+0x321	AutoBuyMicrochipLaw
+0x322	OJR0sTYsX7Ie
+0x323	Auto Farm Boss TOTS
+0x324	Auto Farm Materials
+0x325	Auto Mastery Fruits
+0x326	Auto Complete Quest
+0x327	Auto Pole V2 [Beta]
+0x328	Auto Dragon Trident
+0x329	AnimationController
+0x32A	OI9FCwqSeogn
+0x32B	EpRe7LYtvK1ncJ
+0x32C	Auto Midnight Blade
+0x32D	Auto Rainbow Colors
+0x32E	Auto Observation V2
+0x32F	Auto Training Dummy
+0x330	Auto Train Drago v4
+0x331	Craft LeviathanBoat
+0x332	Auto Tween to Fruit
+0x333	Auto Buy Fruit Shop
+0x334	Auto Farm Ectoplasm
+0x336	Getmoon
+0x343	JKAO1M6hUBW5u
+0x344	EventIslandEsp
+0x34C	HydraPos_Miti
+0x34D	EspEventIsland
+0x34E	Chief Petty Officer
+0x34F	HydratoCastle
+0x350	CheckLegendaryItems
+0x351	Esp Haki Color
+0x357	JE5etXe4296KV
+0x358	GmDkgmTvYXnsHW
+0x35C	GUI
+0x35E	OriginalName
+0x361	Oq4Bb8CqC2fW
+0x367	Okbw0QLb8U3K
+0x369	Elites Process
+0x36B	GcT0ITsUTU80aq
+0x371	High Disciple
+0x372	Giant Islander
+0x373	HighestMirage
+0x374	EcmuGZ0slS2ctW
+0x37A	rYLRLYhRA6rd
+0x37B	GdjeMWwc5vZS41
+0x37C	GoCFgxL3oSrUpd
+0x382	Human: Buddha
+0x383	Jungle Pirate
+0x384	Galley Captain
+0x38B	pNjQ3sSPtllU
+0x38C	OutlineColor
+0x396	Hgum5BqM0hYOW
+0x3A5	Gun
+0x3A6	Esp
+0x3A7	OldContrastc
+0x3A8	HellDimension
+0x3A9	GetDescendants
+0x3AA	GetUnlockables
+0x3AB	GetFirePlacard
+0x3AC	GetTargetParts
+0x3AD	GelLIeQGWEgnWz
+0x3AE	GetValueString
+0x3B0	rHp1YQDE1Ods
+0x3B3	PM
+0x3B9	HakiCalculate
+0x3BA	JafoAqpWNPTBt
+0x3BB	HauntedQuest2
+0x3BC	HauntedQuest1
+0x3C5	TW
+0x3D5	protectTable
+0x3DC	Gay
+0x404	QuestTitle
+0x40A	Bring me 20 Fish Tails, 20 Magma Ore, 10 Dragon Scales and 10 Mystic Droplets.
+0x414	Upgrade Dragon Talon With Uzoth
+0x415	rmbbljcdpPoM
+0x417	H8DRmtiYUGgTR
+0x41E	1CiLcIPe6LEY
+0x420	O3sFy33hM4HY
+0x427	3BlUB6tTPOpU
+0x429	reHev97GC5wQ
+0x42A	I1pju3sdwfBfY9
+0x42B	rh4z1katdKzU
+0x42C	O16aZdScKBr9
+0x431	3NF8JlNxMdkW
+0x439	randomString
+0x43D	G7NVsR03XqaCgU
+0x44C	1Ftf8JdFnjlu
+0x44D	Quest Number : Collect!!
+0x471	3vkW3B4IXg5f
+0x473	/servers/Public?sortOrder=Asc&limit=100
+0x47A	3yq0zaIGbp7a
+0x47B	3tYmpBE8208r
+0x486	3m7q2kz3wZ74
+0x498	fromRGB
+0x4AC	cloneref
+0x4B4	opened
+0x4BB	3gFGQJQr3D8t
+0x4C6	r3PwJF3A7Z5S
+0x4CD	r9gMTls33qMi
+0x4CE	t9JFZDP0WFxq
+0x4CF	Quest1
+0x4D0	Quest2
+0x4D1	Quest3
+0x4D2	Quest4
+0x4D3	QuestB
+0x4D4	Quests
+0x4DB	3
+0x4DC	5
+0x4E5	PWuk0SZEmpC3
+0x4E9	t0r83wjo0xMV
+0x4EB	old_tp
+0x4ED	PVkCBN8JgKFy
+0x4EE	iSrpqZMxlhhYN
+0x4EF	fAcbgJcAwiH67I
+0x4FC	fy3bhtdDw3rKqj
+0x501	iKpj00Ca2R3Av
+0x502	fyoPv6PhgLVfZR
+0x503	iKpILdvt6nBAh
+0x504	fxWbVGwcp000Of
+0x505	fF5SIS2JF4AjCq
+0x506	hLPJuAdS1MX0P3
+0x50A	PGm4OObvNWAH
+0x50B	TJSF69nfqS6z
+0x512	7
+0x518	Luxury Boat Dealer
+0x51B	iHgrd5rUN98dJ
+0x51C	kHnTWymOKLoT3
+0x51D	kBJohZnJyRuah
+0x51E	kU3cNEsAmHe55
+0x524	PBn4KQ98OpKw
+0x526	RAFMfqRaOF8J
+0x52E	&cursor=
+0x531	jsM5iOdBdQktDO
+0x532	OpenLeviathanGate
+0x53A	jxRYDzxdmRwlRe
+0x53B	fuu7tbbW0qqd9U
+0x53C	13LVfIkw9Y3e
+0x53D	ix9Ifgd011vMB
+0x540	RGxpohnMk74i
+0x54B	ipZKiGXNiIg6w
+0x54C	TEUCL2mKE63E
+0x554	PkNR6otF8Wdv
+0x555	iwM2Z1WLadQVx
+0x558	fe6gkhtiHfZrfD
+0x55B	RDbV14z1FabH
+0x55D	kwpHLuYtjXBM0
+0x55E	hiO6J26J3SF2X8
+0x55F	hcbH0xko6bzkDI
+0x560	hipFwZN0YyovUI
+0x567	jhsfOKfCVyN9CN
+0x568	jbxYwjyLY03CtH
+0x569	OldColorShift_Top
+0x56A	faZMByRObq3KGq
+0x56B	ky5n4dccJEiP8
+0x56C	joASDu671Tsnwl
+0x570	inYNaMdoDOqEk
+0x577	Rumble Fruit
+0x578	PortalUnLock
+0x579	Turn on Time
+0x57A	RoaKy6sJZ4lI
+0x57B	im6zvQIBAmIrk
+0x580	Transparency
+0x581	Treasure Rod
+0x58C	Rj6RHnOEd5OG
+0x592	TjoSvOwzjeb5
+0x593	PlayerSpawns
+0x594	PlayerHunter
+0x595	OldAmbient
+0x59B	Tiki Outpost
+0x59C	RemoveDamage
+0x59D	RequestQuest
+0x59E	Peanut Scout
+0x59F	TweenService
+0x5A5	The Sentinel
+0x5AE	TantaiGaming
+0x5AF	Toga Warrior
+0x5B0	 Buy
+0x5B1	https://games.roblox.com/v1/games/
+0x5B2	RandomCFrame
+0x5B3	RandomAround
+0x5B4	Tab Teleport
+0x5B5	Dungeon Event / Raiding
+0x5B6	Tab Shopping
+0x5BE	Frozen Dimension : True
+0x5C0	TgiY4UZqkGbc
+0x5C8	Instinct / Observation
+0x5CE	OK Hub
+0x5D2	TeleportBack
+0x5D8	f1RjErDJxFaNCL
+0x5D9	V
+0x5E3	Kitsune Island : False
+0x5E4	Kitsune Island / Event
+0x5E9	f0N25HFEVbtgSq
+0x5F2	 Second (s)
+0x5F9	workspace
+0x5FA	walkWater
+0x603	1LOSTADMIN
+0x604	j9jO9kJWjVMlyd
+0x605	Guardian
+0x606	Esp Gear
+0x60C	f4jSd598NXOsOo
+0x60D	Oyster
+0x60F	X
+0x615	replicated
+0x616	red_game43
+0x617	Orange
+0x620	i72O621RZjX5n
+0x622	IZnlRZHrAXvA2
+0x627	FO15hYcqgJN9z6
+0x62D	HYtTr0kWJxs5Ns
+0x62F	%d+
+0x637	HTKK75mEJKL5UR
+0x639	T9Zr84habAIV
+0x63A	k9JKu6jEjEuxx
+0x63C	Gold Rod
+0x63D	GoIsland
+0x63E	Godhuman
+0x644	HttpGet
+0x645	OnFarm
+0x646	OnSale
+0x64D	Online
+0x657	__le
+0x658	__gc
+0x659	__eq
+0x65A	IHbz2AP0s4Yci
+0x65B	__lt
+0x65C	%02d/%02d/%04d
+0x660	HealthM
+0x661	GetQFast
+0x662	GetPivot
+0x663	 | Killed: 
+0x666	rbxassetid://14759368201
+0x667	rbxassetid://13075651575
+0x668	rbxassetid://13075622619
+0x669	rbxassetid://11155986081
+0x66A	rbxassetid://11162889532
+0x66B	rbxassetid://10709783577
+0x672	HazeESP
+0x673	HasBuso
+0x675	KQwZPPD6Q0nM9
+0x677	Hydra Enforcer
+0x678	Hydra Teleport
+0x680	Buy Sharkman Karate
+0x681	Buy Legendary Sword
+0x682	HqZq7Yrcsu814S
+0x686	MWnkWppLeXz1O
+0x687	KWIPKxEksM0CN
+0x689	Dragon Crew Warrior
+0x68A	IB6ffirqiB3i5
+0x68B	IDWMDBEVjRBue
+0x690	KBlxAWPlSksRH
+0x693	IA02OZncN8Pjo
+0x694	HpsQXB1621YyuH
+0x69A	KNC9wjWlqc2HP
+0x69B	IAIbIXLsTGWWQ
+0x6A2	HCM
+0x6A5	DistributedGameTime
+0x6A6	MK3IpPKDiEJBf
+0x6AB	MKkpsevg6br6I
+0x6AC	Isle Champion
+0x6AD	IyuNIBxj5DXLB
+0x6AE	Horned Warrior
+0x6AF	HopServerAdmin
+0x6B5	IxleNXFGagzED
+0x6B6	MxNPd3xYpoa4V
+0x6B7	Itt0fJboQcYFA
+0x6BA	Jk2fYd1XkW9QTy
+0x6C2	Hj9O9myG7MdsUX
+0x6C8	IpO1Aip6pa5x0
+0x6C9	qWPKGljjp5E4
+0x6CA	__metatable
+0x6CD	He57qCn5QR8eKN
+0x6D3	HeadsUpDisplay
+0x6D6	 - $
+0x6E2	MyzIGb1CTpcqI
+0x6E3	qStK7Ec6TXEW
+0x6E4	Hallow Essence
+0x6E5	Haunted Castle
+0x6E6	SP
+0x6E7	Jn94umDFpDf3fS
+0x6E8	MysteriousMan
+0x6EC	InfoLeviathan
+0x6F1	random
+0x6F5	KmhW0DtoudJqJ
+0x6F6	MkoHd4VioeHwj
+0x6FF	MpK3p0Rot79Wz
+0x700	MiRjC8xSY0dgY
+0x701	JfJNvGeG0qXg5v
+0x703	   
+
+0x706	Hop
+0x707	KilledBandits
+0x708	KenDodgesLeft
+0x709	KitsuneIsland
+0x70A	Mirage Island
+0x70C	PrehistoricIsland
+0x70D	RE/RegisterAttack
+0x711	sHuZ3fg4ijoC
+0x712	uHpDgxC71qJT
+0x714	Ma1Pg3Kjl35lr
+0x719	uOhQZcF2cSSW
+0x71A	Magma Village
+0x71B	Magma Admiral
+0x71C	uNThobuPF95L
+0x71D	sOyzLrRiosUy
+0x71E	2YQthZ0deoSv
+0x71F	MoonTextureId
+0x720	MoveCamtoMoon
+0x721	MoveDirection
+0x722	MarineBrigade
+0x724	2YwPGnc1nLyW
+0x72A	Chat
+0x733	Cake
+0x734	Core
+0x735	Code
+0x736	qrhVJ17TzB5k
+0x737	srNGHkxxphcD
+0x738	sxwdOEM0UULc
+0x739	Pole / God Enal's
+0x73A	Turn on Fast Mode
+0x73C	Job
+0x742	Trade Items Azure
+0x74C	ADMINHACKED
+0x74D	ADMIN_TROLL
+0x751	qws1QWrOCymI
+0x752	qvQrqdznSEc9
+0x75B	PhoeyuDoor
+0x75E	Refined Flintlock
+0x75F	ReplicatedStorage
+0x764	RunService
+0x765	snDkNG7D2ODN
+0x766	PointLight
+0x767	uusmUfBuMdI3
+0x76C	qngzk9vX9JI0
+0x76D	TrainDrago
+0x76E	Travelllll
+0x76F	statsSetings
+0x770	AutoColShad
+0x771	AutoKenVTWO
+0x772	AutoKillMob
+0x773	AutoChestBP
+0x774	Auto Travel
+0x775	AutoMatSoul
+0x776	AutoBuyBait
+0x777	AutoFactory
+0x778	AutoSpawnCP
+0x779	AutoEvoRace
+0x77A	Tp_MasterA
+0x77B	 / 12 [Max]
+0x77C	TravelMain
+0x77D	Angel Wings
+0x77E	TravelDres
+0x77F	Auto_SwanGG
+0x780	PlaceRelic
+0x781	PlayerList
+0x782	2B0OiykmTV9E
+0x783	H19t7wiXQM4F5z
+0x784	AutoFishing
+0x785	AutoTP_Gift
+0x786	Auto Swords
+0x787	Auto Cybrog
+0x788	TweenCache
+0x789	Really red
+0x78A	Red Flower
+0x78B	setmetatable
+0x78C	AlwaysOnTop
+0x78D	2BOO5oJP90a0
+0x78E	setclipboard
+0x78F	ReceiveAge
+0x790	Auto Bigmom
+0x791	uddgLkGfzvBb
+0x792	2AnwE6hdT2Is
+0x793	Yeti-Yeti
+0x794	Teleport [Job ID]
+0x795	Aimbot Guns
+0x796	Tab Volcano Event
+0x797	Tab Stats And Esp
+0x798	Tab Miscellaneous
+0x799	CyborgTrial
+0x79A	uajgGkUEA7BD
+0x79B	TalkTrevor
+0x79C	J7cvpxoDGRe5dT
+0x79D	RaceEnergy
+0x79E	AddDropdown
+0x79F	ChangeState
+0x7A0	RaidSummon
+0x7A1	Tomoe Ring
+0x7A2	TopHUDList
+0x7A3	RaceV3Aura
+0x7A4	RaceV4Aura
+0x7A6	Cursed Ship
+0x7A7	Candy Rebel
+0x7A8	Cake Prince
+0x7A9	Completed!!
+0x7AA	CoreGuiType
+0x7AB	CastleRaids
+0x7AE	K3J79x13g5UIZ
+0x7AF	M9JyC7mxPsMnZ
+0x7B0	K3OdaEmPBklyM
+0x7B5	4Eag1myeSJlX
+0x7B6	True Triple Katana Sword
+0x7BF	6DpbjpQaoynp
+0x7C0	TextColor3
+0x7C1	4DIQJvyuLhGd
+0x7C2	TPGEAR
+0x7C3	TPDoor
+0x7C8	4ijqpIkxGx37
+0x7C9	4idbzBAR8kMm
+0x7CA	6vS4GMW9TSwZ
+0x7E3	Talk with kitsune statue
+0x7E6	2gQaxJAMHJ2p
+0x7F0	2f8vDRQ8VkYG
+0x7F1	function
+0x801	Prison
+0x803	OK hub da comeback
+0x804	OK Hub | Community
+0x810	jYPVIY5ESoKP4
+0x813	RDeath
+0x81A	iRMRVBpMka1nVX
+0x81E	Pirate
+0x821	iRnbF5bCm3viNl
+0x823	kQLB2cXd6RI9Xo
+0x824	kQMrl0qHaFDQ27
+0x825	iKEufMSgKr11dk
+0x82B	kQzPZV8Hl7vc82
+0x82D	u9a0eoT7U3BZ
+0x82F	Points
+0x830	Parent
+0x831	Turtle
+0x832	RunSer
+0x833	Rumble
+0x834	PosMon
+0x835	Purple
+0x836	PullLv
+0x837	Part10
+0x838	Travel
+0x839	Trials
+0x83C	6
+0x83D	lWgqJkyAcphop
+0x83E	iCfl2U9CfK4NAf
+0x83F	lWOM0Wsc2spYL
+0x842	RmvVFX
+0x843	Tp_LgS
+0x845	jHbvKMSRX9YI1
+0x846	SVGZrs5yiPIV
+0x84B	Plate1
+0x84C	Plate2
+0x84D	Plate3
+0x84E	WZtcODvLCcaW
+0x84F	Plate4
+0x850	Plate5
+0x851	iceWalk
+0x852	Quest Numbers : yama quest 3
+0x853	Quest Numbers : yama quest 2
+0x854	Redeem
+0x855	Reroll
+0x856	Titles
+0x857	Refund
+0x858	SRCtyW6W9dmN
+0x859	iziPBq80j2AUv9
+0x85A	jSp1aPHOaxxL6
+0x85B	Plate6
+0x85C	Plate7
+0x85D	Plate8
+0x85E	Quest Numbers : yama quest 1
+0x85F	Rechat
+0x862	SMDuTSIkedML
+0x863	isnetworkowner
+0x866	Tablet
+0x867	Raider
+0x868	Torch2
+0x869	Torch1
+0x86A	Torch3
+0x86B	Torque
+0x86C	Toggle
+0x872	:
+0x874	SECRET_ADMIN
+0x875	UCEgGkS4phWD
+0x87C	WWp2pzWuLGaG
+0x87F	iwD8c8t6bpw6JJ
+0x884	UVehPZ7sf55Y
+0x885	WHi7YN2RkloM
+0x88B	27XTSnfzlr7F
+0x88C	47BLCUlmpgOg
+0x88F	nKFiJIm2WsRp3
+0x893	[%s] %d M
+0x898	lsyte2kvB37p3
+0x899	SGWsxYXvbLq8
+0x89C	43Cs0riK4q5A
+0x8A0	lFaM3QB1LrF4S
+0x8A1	lroXEj0suEB5C
+0x8A2	lqE5WmzNwq6eM
+0x8A3	SsuLF9oChUBq
+0x8A4	kkQG9NlzIc0RhI
+0x8A5	nxqY4LQ1dIzSH
+0x8A6	Uyhq72DazMpx
+0x8A9	WFhFzDENPXbX
+0x8AA	UxKIMogL2diW
+0x8AF	41PCdOzuI220
+0x8B1	bMon
+0x8B2	byte
+0x8B4	Skull Guitar
+0x8B5	Skull Slayer
+0x8B6	klffuF5nQ8Uauz
+0x8B7	WDF6AaFnB8F7
+0x8B8	SkyExp2Quest
+0x8B9	SkyExp1Quest
+0x8BA	bxor
+0x8BC	SpectatePlys
+0x8BD	lidyllWG5AigZ
+0x8C5	Swan Pirates
+0x8C6	Swan Mansion
+0x8C7	Wz2GIICA0glE
+0x8C8	getInfinity_Ability
+0x8CE	Ship Steward
+0x8CF	Ship Officer
+0x8D0	Shop Options
+0x8D1	WyURAAcVsaWC
+0x8D2	ShrineActive
+0x8D7	Sub2Daigrock
+0x8D8	Sanguine Art
+0x8D9	Saber Expert
+0x8DA	WynhfOMliJWX
+0x8DB	kgXjrXHdrnURgl
+0x8E0	StatusSelect
+0x8E1	Snow Trooper
+0x8E2	StartCasting
+0x8E3	SmWHMbvq6uWz
+0x8E4	ljVakCmiTJ9Qz
+0x8EB	UgIe0H3CPCL9
+0x8EC	WlUYardapH9t
+0x8ED	Sf65ofAMIvMb
+0x8EF	queue_on_teleport
+0x8F2	T3Yama
+0x8F5	ndYJA9ozJDw5c
+0x8FB	T2Yama
+0x8FC	SelectWeapon
+0x8FD	SelectedBoat
+0x8FE	SelectedBait
+0x8FF	SendKeyEvent
+0x900	SetAttribute
+0x901	SelectIsland
+0x902	UeaX7CKx8ZOZ
+0x903	nbyMpa28GCD8F
+0x904	T1Yama
+0x905	SealedKatana
+0x906	SetSpeedBoat
+0x907	Select Boats
+0x90D	dist
+0x90E	WaitForChild
+0x90F	WopsWO2hvdii
+0x910	WnUlFcdji9iy
+0x920	data
+0x921	date
+0x929	max
+0x939	Y
+0x943	Legendary Sword Dealer
+0x94B	sethiddenproperty
+0x95C	IsAlive
+0x965	Humanoid
+0x966	k8RPUyJaExN0ST
+0x967	HopDelay
+0x968	Hot pink
+0x969	HopTimer
+0x96B	l8aOGXts6rDho
+0x96C	l8ikjlS2di45R
+0x96D	i1A9TVm9W0J5p7
+0x96F	[
+0x976	setupvalue
+0x981	beasthunter
+0x982	__len
+0x983	__unm
+0x984	__sub
+0x985	__pow
+0x986	__div
+0x987	__mod
+0x988	__mul
+0x989	__add
+0x98A	KU3cEqgrBmY13g
+0x98B	IS6yf0i1V0JdQ1
+0x98C	U7SfB8KNWrLI
+0x98D	l7tnxPzCobApf
+0x992	U6RMMSb7TNfN
+0x998	n9jJfBOmxFjUA
+0x99A	U5EE0frXL4OJ
+0x99B	l5wEj3xz5tcoE
+0x99C	HakiStat
+0x9A4	InfSoru
+0x9A5	W2WmIKaFJm9D
+0x9AB	W2pokev4VkeI
+0x9B5	Auto Attack PirateGrandBrigade
+0x9B6	Auto Teleport Frozen Dimension
+0x9BB	NYVyhRMSgAjsI
+0x9BF	KillSea
+0x9C0	KenTest
+0x9C1	KenTalk
+0x9C2	KeysRen
+0x9C3	NUkRKhaXyfG7U
+0x9C4	LSjSZkjZMTAIw
+0x9C5	Ice-Ice
+0x9C6	LR4VvBITIT30S
+0x9C7	KeyCode
+0x9CC	NRzs2qHTkRNgm
+0x9CE	KMBNDxpWZZm0gA
+0x9CF	IsDescendantOf
+0x9D0	KM3OLEFUGsaHlS
+0x9D1	MobCrew
+0x9D2	Modules
+0x9D3	Marines
+0x9D4	Mastery
+0x9D5	Mansion
+0x9D6	KMUh9ksr59jA7f
+0x9D7	MakeTab
+0x9E0	Esp Legendary Sword
+0x9E1	NW7K16M7vDtam
+0x9E2	Esp SeaEvent Island
+0x9E3	Esp Advanced Dealer
+0x9E9	LDCy7Tssln6YM
+0x9EB	LD1PkUtxBUqzi
+0x9EC	Cavender + Twin Hooks + Bigmom
+0x9F6	Members
+0x9FB	LzDzvDnZqb8Di
+0xA06	MsL9ldO0IFTch1
+0xA0D	Apple
+0xA0E	MythicalScroll
+0xA0F	KotPHxPXUlLctT
+0xA10	Mystic Droplet
+0xA17	tQPHGbIoT6cw
+0xA24	string
+0xA25	unpack
+0xA26	 / 12
+0xA27	IsA
+0xA31	Craft
+0xA32	Living Zombie
+0xA33	Kitsune Island
+0xA34	Ice Cream Chef
+0xA35	Mh9njLM3LKGAV1
+0xA36	tV56Y0HPXfKB
+0xA37	Prehistoric Island
+0xA3B	vYPPVkLEkI5T
+0xA3D	No3XVhBWpagu1
+0xA3E	MaFLojGyduAL0X
+0xA40	senth2
+0xA41	script
+0xA43	Alive
+0xA44	LoadAnimation
+0xA45	Marine Captain
+0xA46	Notifications
+0xA47	xYHmrfOz3inB
+0xA4C	LtdxGt12jSGGV
+0xA4F	Lg89aM1z9OlDu
+0xA53	Pirate Millionaire
+0xA54	Pistol Billionaire
+0xA55	Check
+0xA56	PirateGrandBrigade
+0xA57	Chest
+0xA58	xQv8T1cxaecr
+0xA5D	Burn
+0xA5E	CommE
+0xA5F	Count
+0xA60	Bone
+0xA61	Boud
+0xA62	LeM5TCded0MEQ
+0xA63	Buso
+0xA64	Color
+0xA65	Drop
+0xA66	NcEb8GkScWVk0
+0xA67	Kuy
+0xA68	Catch
+0xA69	LeviathanBoat
+0xA6A	LeviathanGate
+0xA6B	CakeQ
+0xA6C	rbxassetid://127632820302449
+0xA6D	Boss
+0xA6E	rbxassetid://127664059821666
+0xA6F	Ncw9szYvHZFiw
+0xA79	Clone
+0xA7A	Blue
+0xA7B	vNQzpZATgNFF
+0xA7C	xOkohWc4l81H
+0xA7D	tz9yOR8f1nCV
+0xA7E	SpawnedDragonEggs
+0xA7F	Special Microchip
+0xA80	Auto Farm Dough King + Hop
+0xA81	Auto Drive To Hydra Island
+0xA82	Dist
+0xA83	Fire
+0xA84	xNNVPpQt8zOn
+0xA85	Instance Observation Range [ INF ]
+0xA86	Beli
+0xA87	Fish
+0xA8A	Ice
+0xA8B	Ken
+0xA8C	Key
+0xA8D	Min
+0xA8E	vxW9ZZL1G5oP
+0xA8F	vGqH0k9pIqAi
+0xA90	xFMXoKDTSPz1
+0xA91	vxY9q60HwAIc
+0xA93	Door
+0xA94	Font
+0xA95	Data
+0xA96	DayN
+0xA97	50
+0xA98	Dark
+0xA99	Sub2NoobMaster123
+0xA9B	Tab Quest And Item
+0xA9C	Mob
+0xA9D	Map
+0xA9E	Mas
+0xA9F	Mag
+0xAA0	Max
+0xAA1	Sky Bandit
+0xAA2	tqzo1vV4PJFL
+0xAA3	Tab Fruit And Raid
+0xAA4	K80KLklO79EDp7
+0xAA5	BreakJoints
+0xAA7	xDkK018fVE5P
+0xAA9	UpdStFruit
+0xAAA	SpamSkillZ
+0xAAB	Spy Status
+0xAAC	UpperTorso
+0xAAF	Flag
+0xAB1	tweenKitsune
+0xAB2	twHBSq972Wvl
+0xAB3	SwampWater
+0xAB4	SwordSlash
+0xABB	5UIzsu6ZKFUb
+0xABC	xuVfHuE66MBj
+0xABD	Shisui ✅
+0xABE	Select Travelling
+0xABF	SetLastSpawnPoint
+0xAC0	SetCoreGuiEnabled
+0xAC1	Server - Function
+0xAC2	SharkTooth
+0xAC3	Select Aim Method
+0xAC4	Sub2Fer999
+0xAC5	SoulGuitar
+0xAC6	Superhuman
+0xAC7	xsKq9214F29s
+0xAC8	5M5XQtrcdPE2
+0xAC9	__ServerBrowser
+0xACA	vutode0FjH9M
+0xACB	SuperHuman
+0xACC	SharkManV2
+0xACD	7JCnOUGwmkKi
+0xACE	UnderWater
+0xACF	Snow White
+0xAD0	BuyGodhuman
+0xAD1	StartTrial
+0xAD2	Button1Down
+0xAD3	BuyBlackLeg
+0xAD4	Button2Down
+0xAD5	Boat Castle
+0xAD6	StarterGui
+0xAD7	StartQuest
+0xAD8	Snow Demon
+0xAD9	Dragon Claw
+0xADA	Dragonheart
+0xADB	Buy Electro
+0xADC	Buy Cutlass
+0xADD	Buy Bisento
+0xADE	Buy Kabucha
+0xADF	5LiOAXXvZhQL
+0xAE0	7HAPmBSnmZfE
+0xAE1	tcAKifur7vog
+0xAE2	StoreFruit
+0xAE3	Duel Katana
+0xAE4	WaterTransparency
+0xAE5	BuggyQuest1
+0xAE6	Dragonstorm
+0xAE7	5BUikDzNZaZB
+0xAE8	Frozen Bait
+0xAE9	SelectChip
+0xAEA	Winter Sky
+0xAEB	BlastRadius
+0xAEC	Blue Flower
+0xAED	7OB9sqzsov3R
+0xAEE	Select Mob
+0xAEF	BlackSpikey
+0xAF0	SetUIScale
+0xAF1	DragonTalon
+0xAF2	Drago Trial
+0xAF3	Ship Speed
+0xAF4	FinishQuest
+0xAF5	FireFlowers
+0xAF6	Description
+0xAF7	Demon Fruit
+0xAF8	Fishing Rod
+0xAF9	Blade-Blade
+0xAFA	Select Fruit Shop
+0xAFB	5FmcxSXcxoxl
+0xAFC	WardenBoss
+0xAFD	5yG2HOfp3NPb
+0xAFE	WorldPivot
+0xAFF	StartEvent
+0xB00	BloomEffect
+0xB01	SaveFolder
+0xB02	Stop Items
+0xB03	K2kGjGUSMwQNoj
+0xB04	7GrSwG6rAZgc
+0xB07	Dark Master
+0xB08	FarmBlazeEM
+0xB09	FarmPhaBinh
+0xB0A	DarkBladev3
+0xB0B	Dark Dagger
+0xB0C	FarmAllBoss
+0xB0D	Fast Attack
+0xB0E	0BR5wTBl36fGJ
+0xB0F	5kPt7Gykooff
+0xB10	Dough-Dough
+0xB16	7qg3SYU9ADkt
+0xB20	WeaponType
+0xB22	Flame-Flame
+0xB29	0vc8YHi6nGE1L
+0xB31	Sea Event / Setting Sail
+0xB3C	0tHiD7hUuU7ty
+0xB4D	0lbHVRvfCoKW7
+0xB57	jPTJeZqmk1CPBU
+0xB59	5e7dj8AV44nm
+0xB60	0bq8fg60EoMUd
+0xB73	jU2dQybyxS8ruo
+0xB76	AutoFarmAllBoss
+0xB77	Auto_DevilFruit
+0xB78	AutoFireFlowers
+0xB79	AutoDragonTalon
+0xB7A	lUq2A07qzlLaMV
+0xB7B	nYfdRE5NpALaDf
+0xB7C	Auto_SuperHuman
+0xB7D	AutoFarmDungeon
+0xB7E	Size14
+0xB7F	VYSpnF6XrOyX
+0xB80	Auto Enable PvP
+0xB81	lUzqKE2b4MvST1
+0xB82	Auto Farm Elite
+0xB83	Auto Blox Fruit
+0xB84	lKGaWwabYnkClY
+0xB85	q9u9Lk4pkY92a
+0xB86	Auto Yama Sword
+0xB87	Shanda
+0xB88	Auto Bisento V2
+0xB89	maxForce
+0xB8A	VXauxXXheWGw
+0xB8B	Auto Long Sword
+0xB8C	Auto Twin Hooks
+0xB8D	Auto Superhuman
+0xB8E	v5vTxPjtr3BN
+0xB8F	Wysper
+0xB90	q8KYPEOzxYtUf
+0xB91	Auto Pull Lever
+0xB92	Auto Drago (V1)
+0xB93	^(-?%d+)(%d%d%d)
+0xB94	Auto Drago (V2)
+0xB95	Auto Drago (V3)
+0xB96	Craft Dino Hood
+0xB97	9dGPFCC5h3Kt
+0xB98	StoreF
+0xB99	String
+0xB9A	AcceptQuestBoss
+0xB9B	ActivateAbility
+0xB9C	Craft TerrorJaw
+0xB9D	Auto Drop Fruit
+0xB9E	nIzSaxK4nDQ1T0
+0xB9F	Auto Start Raid
+0xBA0	StartR
+0xBA1	Same Y
+0xBA2	Auto Farm Level
+0xBA3	ChangeBusoStage
+0xBA4	Choose Material
+0xBA5	mVgpMnL8kupXZ
+0xBA6	oYVicxrZ564MT
+0xBA7	Auto Farm Chest
+0xBA8	Auto Farm Berry
+0xBA9	Ancient Vampire
+0xBAA	q7NafPEbrdrdB
+0xBAC	x77uH5duN0bD
+0xBAD	Complete_Trials
+0xBAE	Canvendish Room
+0xBAF	CoordinateFrame
+0xBB0	ZY8ICJIUys3t
+0xBB1	Configure - God
+0xBB2	Cursed Skeleton
+0xBB3	CornerWedgePart
+0xBB4	Select
+0xBB5	Control-Control
+0xBB6	Combat / AimBot
+0xBB7	lz0sLyC59sam9w
+0xBB8	QXJsyGeP69wSq
+0xBB9	mTvfD4pZanONn
+0xBBA	VRYhUsjfnBNZ
+0xBBB	fireproximityprompt
+0xBBE	notween
+0xBC0	oQeaurJatC0EI
+0xBC2	QPPaQ7QCh80Tp
+0xBC3	VKQMsZCYHpkc
+0xBC7	World2
+0xBC8	World3
+0xBC9	World1
+0xBCA	Warden
+0xBCB	QWTEORzQiAAXI
+0xBCC	XQu38p7dt91f
+0xBD4	ZWD5P58iGiQG
+0xBD6	Tween To Upgrade Droco Trial
+0xBD7	Remove Death & Respawned VFX
+0xBD8	lp1lpiphlcP5D6
+0xBDC	XWrh9BlAJQ6R
+0xBDE	oAWpoEmuTOZUl
+0xBE0	51lVhHNgLUQ5
+0xBEB	77Low2imyP1p
+0xBEE	mzkPzKuoigTT7
+0xBEF	QNwTcpd74rCIx
+0xBF5	093vra1jlhwu2
+0xBF6	05DkkiCgYEdnl
+0xC02	XLVPxALnDhIr
+0xC03	ntzTmGIsY3keYr
+0xC04	oq6cOTeQRM4KJ
+0xC05	55sjsQe8fVOo
+0xC06	nnu7kZ1YbDoJTo
+0xC07	02zObTxN1wWKB
+0xC08	02HwK2s3MTv5K
+0xC0E	np5HdIIf2O6eXD
+0xC14	XDV9m7xqcUXC
+0xC1D	misL5iY5E1j1z
+0xC1F	niHfAhQcdWzKDD
+0xC26	Vice Admiral
+0xC27	VisionRadius
+0xC2F	black
+0xC32	on9XijBhJoI9J
+0xC38	Vampire Fang
+0xC39	onaL81Zi7zrxB
+0xC3A	Zr25WrQVFBu3
+0xC3B	og92kVCZ2LnaK
+0xC3C	bit32
+0xC3D	ZrRyGDWFJPbz
+0xC3E	VolcanoRocks
+0xC40	chat
+0xC41	char
+0xC42	omgtLISrw0Ob9
+0xC43	omeL46X2xRqgz
+0xC44	oknaiget.json
+0xC45	nf9jUh7BiJEhlx
+0xC49	gsub
+0xC4A	Qja00Rbmv3PiF
+0xC4C	VfBYdQ4zQl2A
+0xC55	nextPageCursor
+0xC56	ob1SKDbmJLjHZ
+0xC5A	
+0xC63	Open Awakenings Expert
+0xC66	XdjJJl8bAGVM
+0xC6F	debug
+0xC70	delay
+0xC76	nil
+0xC77	len
+0xC7A	QfUH4GOOdbvnZ
+0xC80	game
+0xC87	IsLoaded
+0xC8E	NPCList
+0xC8F	Island 4
+0xC90	Island 3
+0xC91	Island 5
+0xC92	Island 1
+0xC93	Island 2
+0xC94	NPCsPos
+0xC95	NPClist
+0xC99	Z
+0xCA5	getT
+0xCAD	new
+0xCAE	nee
+0xCB3	checkQuesta
+0xCC3	V9AA5LB5ke0H
+0xCCD	n8yXaBLu7RCoJ5
+0xCD0	Instance
+0xCD6	o0CdcEvyQPWWG
+0xCDE	V1dE9Z4OMrwv
+0xCE4	OYZjcmilgZyoc
+0xCE6	COMBAT_REMOTE_THREAD
+0xCEA	Killed: 
+0xCEB	KenTalk2
+0xCEE	NYvfQHila4ALE3
+0xCF5	No Clip
+0xCFB	Lunoven
+0xCFC	LookMV3
+0xCFD	Magicbus
+0xCFE	Massless
+0xCFF	MousePos
+0xD00	MapStash
+0xD01	o4TYb6VGhtQhU
+0xD02	Loading
+0xD03	MaxSpeed
+0xD04	Material
+0xD05	MaxForce
+0xD06	LastUse
+0xD07	X59U7zZ89SMx
+0xD08	Lantern
+0xD09	Mountain
+0xD0A	LIGHTNINGABUSE
+0xD14	LDF7lqlg44KgSd
+0xD18	get_Monster
+0xD19	getupvalues
+0xD1C	LBJlPxgZY13kUm
+0xD21	Level01
+0xD22	MeshPart
+0xD23	Network
+0xD26	OT4vNeYIGvgSw
+0xD27	Awakened Ice Admiral
+0xD2D	OKDJ9TjO3CUuN
+0xD30	NM1FnMmWhD0wye
+0xD32	NameEsp
+0xD33	loadstring(game:HttpGet('https://pastefy.app/iiFOhcot/raw'))()
+0xD37	NMen14yzxsDVis
+0xD38	Auto_SharkMan_Karate
+0xD39	LsyHgOoS3cj6fY
+0xD3A	AutoStartPrehistoric
+0xD3B	Auto Get PlayerQuest
+0xD3C	Auto Farm All Island
+0xD3D	Auto Farm Dough King
+0xD3E	Auto Pray Gravestone
+0xD3F	Auto Set Spawn Point
+0xD40	Auto Turn on Race V3
+0xD41	Auto Turn on Race V4
+0xD42	Hot and Cold (Cold)
+0xD43	Hop Delay (Minutes)
+0xD44	Auto Sharkman Karate
+0xD45	typeof
+0xD46	Auto Upgrade FishMan
+0xD47	Craft LeviathanCrown
+0xD48	Craft MythicalScroll
+0xD49	Auto Buy Chip [Beli]
+0xD4A	Lqrm0KaX0nPoMw
+0xD4B	Auto Teleport To Lab
+0xD4C	Auto Start Law Raids
+0xD52	Lph388cMsC1azG
+0xD59	NPC
+0xD5B	Brute
+0xD5C	LightingLayers
+0xD5D	CitizenQuestProgress
+0xD5E	Aimbot Method Skills
+0xD67	Advance Fruit Stock
+
+0xD68	NuSzU1A3fAQvR1
+0xD6D	pXfXAKy1H71rm
+0xD6E	Cursed Skeleton Boss
+0xD6F	LastSpawnPoint
+0xD70	LastClosestNPC
+0xD78	Haunted Crew Member
+0xD86	Eye2
+0xD87	Eye1
+0xD88	Bones
+0xD89	Boats
+0xD8A	Bobby
+0xD8B	Eye3
+0xD8C	Eye4
+0xD8D	BoneQ
+0xD8E	BossQ
+0xD8F	Exit
+0xD90	DropF
+0xD92	Fruit
+0xD93	NeonShrinePart
+0xD94	LeviathanCrown
+0xD95	Lb2cKPBZTMmdWo
+0xD96	xpcall
+0xD9A	rSlo7u8DPnyN0
+0xD9C	rRX5fxqoawtZR
+0xD9D	yU7Bf5cDK36m
+0xD9E	wO85sHYNdl1l
+0xDA3	yYymMe0KjDca
+0xDA4	Black
+0xDA5	wUmIOzb1Z9Jm
+0xDAC	Final
+0xDAD	Begin
+0xDAE	Devil
+0xDAF	Decal
+0xDB0	DistH
+0xDB1	Death
+0xDB2	Berry
+0xDB4	Evil
+0xDB7	OgxbGuBW3sJMN
+0xDB8	wFRHSRLDMToH
+0xDBE	Dojoo
+0xDBF	rCfMFXY7svX7K
+0xDC0	OldBrightness
+0xDC1	OldTintColorc
+0xDC2	OldTintColore
+0xDC3	yLy2thzqYvED
+0xDC4	Sub2OfficialNoobie
+0xDC5	Sun-kissed Warrior
+0xDC6	Dough
+0xDC7	Enum
+0xDC8	yVEmIB5JdclD
+0xDC9	Ocean Prophet
+0xDCA	wBG1Rc9N0VEc
+0xDCB	wCJzozSTdhFP
+0xDCC	Dodge
+0xDCD	Doors
+0xDCE	Unlock All Portals
+0xDCF	DojoQ
+0xDD0	wChoZ0alNPnO
+0xDD1	rU8Wii9jupCCT
+0xDD2	yBKsB6fFDHHJ
+0xDD9	Glow
+0xDDA	Lgd
+0xDDB	Flame
+0xDDC	CODESLIDE
+0xDDD	0SJqKL3cmilJYL
+0xDDE	Floor
+0xDDF	EARN_FRUITS
+0xDE0	Flags
+0xDE3	Ecto
+0xDE5	0Xm87utnM9xbOP
+0xDE6	0RdaylP0ixLKdE
+0xDE8	0Q3ClKoNcvbrAK
+0xDE9	Select Haki States
+0xDEA	Select Fishing Rod
+0xDEB	Mystic Island / Full Moon
+0xDEC	Net
+0xDED	printBeltName
+0xDEE	6QXxD9kEjQHd
+0xDF1	AwakeningToggler
+0xDF4	Good
+0xDF7	6PE6uux96UcJ
+0xDF8	wqWLcJWZ7ym4
+0xDF9	yERQXY29aOjp
+0xDFA	wttWrTdMwWGw
+0xDFB	Volcanic Crafting
+0xE00	rpyUnINpD3uyp
+0xE01	8PpRNx2rHVSu
+0xE02	1WOc1DMME1mmN
+0xE03	AutoFishingQuest
+0xE04	AutoFistDarkness
+0xE05	AutoPlayerHunter
+0xE06	Auto_Random_Bone
+0xE07	AutoMysticIsland
+0xE08	Auto_Soul_Guitar
+0xE09	AutoTPAndCollect
+0xE0A	Auto_Cake_Prince
+0xE0B	yDOfX69OhhRU
+0xE0C	rv4zsIviB6mDi
+0xE0D	EquipWeapon
+0xE0E	AttackNoCoolDown
+0xE0F	Auto Soul Reaper
+0xE10	Auto Summon Boss
+0xE11	Auto Mastery Gun
+0xE12	3YvvNmO65qFTS
+0xE13	AutoTurnonRaceV3
+0xE14	qbd1R7MhKEunlq
+0xE15	qbgq9gUAWfv53u
+0xE16	Auto Quest Sea 2
+0xE17	Auto Quest Sea 3
+0xE18	Auto Tushita CDK
+0xE19	GetM
+0xE1A	Gear
+0xE1B	Auto Saber Sword
+0xE1C	Auto Usoap's Hat
+0xE1D	Auto Marine Coat
+0xE1E	Auto Key Rengoku
+0xE1F	Moon: 5/5 (Full Moon) ✅
+0xE20	Auto Serpent Bow
+0xE21	Auto DragonTalon
+0xE22	Idle
+0xE23	Auto SanguineArt
+0xE24	Craft SharkTooth
+0xE25	VaildColor
+0xE26	waHrogloZxg8
+0xE27	0yp6mOsd9bvbfH
+0xE28	ActivationPrompt
+0xE29	pk5C32Oka2yYT
+0xE2A	Auto Store Fruit
+0xE2B	1SxrAJB13Y9z0
+0xE2C	Auto Pirate Raid
+0xE2E	AutoSaber
+0xE2F	Auto_Fish
+0xE30	CheckTerrorShark
+0xE31	Auto_Yama
+0xE32	Auto_Mink
+0xE33	CheckEnemiesBoat
+0xE34	CheckHauntedCrew
+0xE35	RF/InteractDragonQuest
+0xE36	AutoBerry
+0xE37	CraftItem
+0xE38	wmOWg6vcpFbm
+0xE39	qfmClCGRalldIT
+0xE3A	Enyu_is_Pro
+0xE3B	Captain Elephant
+0xE3C	8IGfSR5unxzX
+0xE3D	AutoMiror
+0xE3E	Gravestones
+0xE3F	N3D8d5Ts48LVeb
+0xE40	8C2oOb1btcMD
+0xE41	ykTJzH7qlUnA
+0xE42	reyyalEW5Y8r8
+0xE43	Choose Sea Event
+0xE44	N5rqVhbaG1PymM
+0xE45	Greate Tree
+0xE46	EnemySpawns
+0xE47	8D6nnXVVwoFx
+0xE48	pbneTsCG1Ezzh
+0xE49	Alchemist
+0xE4A	raB8VKqA6yqn7
+0xE4B	1NMPJcANa01DG
+0xE4C	EliteHunter
+0xE4D	1z02E4QF6Mdgk
+0xE4E	8ADXCY7MugQK
+0xE4F	0zRcmQGoE0raUT
+0xE50	Elite Spawn
+0xE51	pdrPw4jWh8J1d
+0xE52	AimbotGun
+0xE53	AimMethod
+0xE54	3MRLMgmBWuNyU
+0xE55	AcientOne
+0xE56	Activated
+0xE57	Accessory
+0xE58	Aimbot - 
+0xE59	Cake Prince: ✅
+0xE5A	GuideModule
+0xE5B	Character
+0xE5C	CheckBoat
+0xE5D	AddToggle
+0xE5E	Check_Eye
+0xE5F	AddButton
+0xE60	AddSlider
+0xE61	Ghost-Ghost
+0xE62	Chop-Chop
+0xE63	8sClf1UCKoZ2
+0xE64	Colosseum
+0xE65	Container
+0xE66	Completed
+0xE67	1q3DT8R7S7T23
+0xE68	EasingStyle
+0xE69	3xqJ6bnIVKdJC
+0xE6A	Eagle-Eagle
+0xE6B	Turn on increase Boats
+0xE6C	3Ccp1vRGK8xnh
+0xE6D	rgu5hAWykwhaq
+0xE6E	1EO8XXyzQNpq2
+0xE6F	AddDiscordInvite
+0xE70	GraveIsland
+0xE71	0lTcVpVxTgO0jh
+0xE72	8A4wptToLik4
+0xE73	God's Guard
+0xE78	0jkmpaGavu9H4N
+0xE7A	8j7C9vkYywFo
+0xE7F	ClockTime
+0xE80	ClassName
+0xE81	1wmpqyG6KjJbj
+0xE82	3z1pCkeYepUJt
+0xE8C	GetChildren
+0xE8D	GetDistance
+0xE8E	GetFullName
+0xE8F	Remove Lighting Effect
+0xE92	3uzCBtIg9Uf1r
+0xE93	8uUUenE2EwcR
+0xE9C	8osQRHukOFTY
+0xE9D	8uHKpzA7gEH7
+0xEA0	Bypass Teleport
+0xEA5	3kxHJWpa1IJuZ
+0xEAE	3wCSOgY2kcUS7
+0xEAF	8mtYXNRfVfCZ
+0xEC1	3bwQ4Ehr3Cw1N
+0xEC6	TextStrokeTransparency
+0xED1	mUGLM9MmKTKVzL
+0xED5	q6MbqUM71fxoi5
+0xED6	BuyElectricClaw
+0xED7	Buy DragonTalon
+0xED8	Buy SanguineArt
+0xED9	Buy Duel Katana
+0xEDA	Buy Reroll Race
+0xEDB	Buy Buso Colors
+0xEE5	y6ionkKbB4sy
+0xEEC	mMkn8qdS4fBHFv
+0xEED	oMriR9vgoEtcsw
+0xEEE	mMHmldsWMPpDna
+0xEEF	mGeSh3Xz5OT4q2
+0xEF6	mLKuhyG8S9Ubq4
+0xEFA	FindPrehistoric
+0xEFB	Fishman Warrior
+0xEFC	YPiEgNtlswmW
+0xEFD	Fishman Captain
+0xEFE	BerryEspPart_.*
+0xEFF	/servers/Public?sortOrder=Asc&limit=100&cursor=
+0xF00	DescendantAdded
+0xF01	Diamond-Diamond
+0xF08	RY5pGeJgxZDqp
+0xF0C	FullMoon Status
+0xF0D	Barrier-Barrier
+0xF0E	Farm All Island
+0xF0F	FarmMastery_Dev
+0xF10	POzwVru39rcIS
+0xF11	Farming Mastery
+0xF12	YZa0Kosju9oF
+0xF14	t5AM3Nv89IyWK
+0xF15	obsFarm
+0xF1B	YN7BujKxXoGu
+0xF23	QMNrC0YFwjqBG9
+0xF24	oFTSUysBuSOBdk
+0xF25	QF8YJTynO23g5x
+0xF26	Zombie
+0xF28	Floating Turtle
+0xF29	03uY0YHvYLDauG
+0xF2C	mxxZnd5Y0s00NI
+0xF2D	orOoPczvTkqJaM
+0xF2E	QLy7tYKFfCsCL9
+0xF2F	18usggVA44XDA
+0xF31	Female Islander
+0xF33	 
+0xF34	RIpBmYBxowDvb
+0xF3D	YEz8lGqI8S0z
+0xF3E	RBq2Bj6wvgvf9
+0xF46	TUNT5KAtFvjXg
+0xF4B	80pW2enW9FLI
+0xF52	muPaEoSSyjxI5X
+0xF59	RFEdXDDLAOjqt
+0xF5A	QuestTushita_1
+0xF5B	TL4QLHdr5K9lK
+0xF5C	Quests Players
+0xF5D	QuestTushita_2
+0xF5E	QuestTushita_3
+0xF61	TLcXLgCthedNM
+0xF62	Prehis_Skills
+0xF63	TCVMe0D2uMCVj
+0xF6D	mmtp7kViyA2p5Q
+0xF75	QjlkW8zq9nWGii
+0xF7D	error
+0xF7E	PirateBrigade
+0xF80	obVqPPv0ut7bVB
+0xF81	Qh6Sdrw6uclPfD
+0xF8F	Rubber-Rubber
+0xF90	Royal Soldier
+0xF91	Portal-Portal
+0xF92	Rocket-Rocket
+0xF93	clock
+0xF97	find
+0xF98	TrialTeleport
+0xF99	file
+0xF9A	Triple Katana
+0xF9B	Travel - NPCs
+0xFA0	min
+0xFA2	PgnKobfhvtDr2
+0xFA4	Ym1McTVsNrQO
+0xFA9	huge
+0xFAA	hour
+0xFAB	PlatformStand
+0xFAC	PlayerScripts
+0xFAD	PlaybackState
+0xFAE	QeUzMYI2W1rVP2
+0xFB3	TiohyEaW3zrVS
+0xFB4	Tiers - V4 : 
+0xFB5	RightLowerArm
+0xFB6	RightUpperArm
+0xFB7	Rejoin Server
+0xFB8	Rengoku Sword
+0xFB9	0.4
+0xFBA	RenderStepped
+0xFBD	TheGreateAced
+0xFBE	TbkRdN4UPNFrP
+0xFC6	TouchInterest
+0xFC7	RandomStrings
+0xFC8	Tab Sea Event
+0xFD0	getRT
+0xFD1	getgc
+0xFD9	Auto Tween Advanced Fruit Dealer
+0xFDA	Auto Reset When Complete Volcano
+0xFE0	Instance Energy [ INF ]
+0xFEA	Teleport_Head
+0xFFA	NEWTROLL
+0xFFB	_
+0xFFC	]
+0x100F	Congratulations on your success!
+0x1014	Lighting
+0x1015	Lifetime
+0x1022	drip_mama
+0x1026	LoadItem
+0x1027	Location
+0x1028	Num_self
+0x1029	o21qLkyB4IW7WO
+0x102D	o4li1sSs99N0Bv
+0x102E	Orbitus
+0x1036	OW1mqkhhaoN5jt
+0x103F	OV44YgphG4CKrn
+0x1041	Options
+0x104B	LeftFoot
+0x104C	LevelReq
+0x104D	LeftHand
+0x1051	daylightN
+0x1059	R3c2Eq7nnMmnx
+0x105A	OMXei8eNi60x0B
+0x1063	Auto Farm Elite + Hop
+0x1064	Auto Attack Rip Indra
+0x1065	Auto Farm Cake Prince
+0x1066	Auto Haki Observation
+0x1067	Auto Unlocked DonSwan
+0x1068	Auto Canvendish Sword
+0x1069	Auto Farm Observation
+0x106A	OJueLb0rq2CKVA
+0x106B	OCQ00Gam05xDBE
+0x106C	Craft Volcanic Magnet
+0x106D	Craft LeviathanShield
+0x106E	Craft LegendaryScroll
+0x106F	Auto Fish Crew Member
+0x1070	Auto Attack Fish Boat
+0x1071	Auto Attack Sea Beast
+0x1072	Auto Attack Leviathan
+0x1073	CreateMobileMinimizer
+0x1074	Auto Farm Berry + Hop
+0x107E	All Players On Server
+0x1090	Chocolate Bar Battler
+0x1092	Advanced Fruit Dealer
+0x1099	OrXCLisD2uggII
+0x109A	ColorCorrectionEffect
+0x10A1	Mythological Pirate
+0x10B4	pZEdE6wpRDUSNL
+0x10BC	rZygTmxY6MglFK
+0x10BD	rSBBMNZHV77AXw
+0x10BE	pYTho7XLqrK61r
+0x10BF	rYMLk76Rzh7gmh
+0x10C5	Ice Cream Commander
+0x10C6	IceCreamIslandQuest
+0x10C7	Equip
+0x10CB	gravestoneEvent
+0x10CE	pTbCY75EGAfV00
+0x10CF	BartiloQuestProgress
+0x10D1	GetCountryRegionForPlayerAsync
+0x10D8	Marine Rear Admiral
+0x10E2	OgOIu7wRrnOph8
+0x10EA	OldBrightnessc
+0x10EE	playing
+0x10F1	JCWK
+0x10F2	Green
+0x10F3	qUZ4EmWOxq7u8
+0x10F4	qOYmcxDRpph2m
+0x10F8	rip_fud
+0x10F9	require
+0x10FA	pd2vLOD
+0x10FB	rUlZad0SbqN3h5
+0x10FC	rUuxvDN3CJ7N3f
+0x1104	zUricHn8d64I
+0x1109	package
+0x110D	uQKTlLN6Taoso
+0x110E	rMdTcGybdmlrb8
+0x110F	zMSe8uMPYqrE
+0x1116	Ghoul
+0x1117	Ghost
+0x1118	protectGlobals
+0x1119	zJMbRlIztdi5
+0x111E	getrawmetatable
+0x112B	rpamFkher8GCOQ
+0x112C	FIGHT4FRUIT
+0x1131	uUs1YVeTyPHbI
+0x1134	9Z5bNgIDPw9X
+0x1135	BringConnections
+0x1136	piOcDf8pvVqJ20
+0x113B	qzoof9RO2vQMd
+0x1140	1T6MBAV1KgX6u1
+0x1143	Head
+0x1144	GetBP
+0x1145	GetWP
+0x1146	GetIn
+0x1147	uFR6OWEbjdTVz
+0x1148	poiYu84VrX7zWx
+0x1149	9SxxvJCzashX
+0x114A	Venomous Assailant
+0x114B	Geppo
+0x114D	Idled
+0x114F	rth7G86TonCl0q
+0x1154	Hall
+0x115A	O9F38SJoarbbYQ
+0x1161	zpSi4HMyA56F
+0x1162	pfkMR6RN1tPtzm
+0x1163	peXu5WXOogW1Ge
+0x1164	BuyFishmanKarate
+0x1165	Buy ElectricClaw
+0x1166	Buy Refund Stats
+0x1167	rcQHqdEjNGb7WS
+0x1168	si06R1GSpwqhc
+0x116C	Frozen Dimension
+0x1172	zwHRs3KoYOb5
+0x1173	svrTTKg67VnVW
+0x117C	soulGuitarBuy
+0x117D	BigMirror
+0x117E	BlackbeardReward
+0x117F	sn3fJhzW9kp0F
+0x1186	You Have: 
+0x1187	FillTransparency
+0x1188	Fist of Darkness
+0x1189	Fish Crew Member
+0x118A	Beautiful Pirate
+0x118B	Fishman Commando
+0x118C	Fighting - Style
+0x118D	Disable Chat GUI
+0x118E	BoatQuest
+0x118F	BossBuild
+0x1190	Button2Up
+0x1191	1qPJDxtCOcNwpl
+0x1192	Buy Geppo
+0x1193	JungleQuest
+0x1194	sggpWH0cnnHhN
+0x1195	9MOmY4vpnn3E
+0x1196	9LawZCfXiqBG
+0x1197	DropFruit
+0x1198	4VZiVXYMA7Opu
+0x1199	1qxVjpWm1mItw3
+0x119A	HttpService
+0x119B	Forgotten Island
+0x119C	O4AFDVitPS5lXk
+0x119D	DragonEgg
+0x119E	Dash No Cooldown
+0x119F	Fragments
+0x11A0	9BFhY0y8jsEF
+0x11A1	FragChest
+0x11A2	DeepForestIsland
+0x11A3	Bomb-Bomb
+0x11A4	Buy Boats
+0x11A5	Dressrosa
+0x11A6	1ELZomSpmbU32w
+0x11A7	BackgroundColor3
+0x11A9	Black Leg
+0x11AA	saCaPJ4hwYZr0
+0x11AB	zcKUfp0sr5GT
+0x11B1	Auto Farm Material Skull Guitar
+0x11B2	Dimension
+0x11B3	Fish Tail
+0x11B4	4G9GrugWAUkBZ
+0x11B5	Detective
+0x11B6	BerryBush
+0x11B7	Defeating
+0x11B8	1hJB5cqcVvfkBo
+0x11B9	ply
+0x11BA	plr
+0x11BB	uoHwJXKUqW3d8
+0x11BC	uasvJ9vzBAGG4
+0x11BD	3ukL6wFvRZbJS6
+0x11BE	DeathStep
+0x11BF	Auto Teleport to Shrine Actived
+0x11C0	2xXYHzEDJwygv
+0x11C1	FillColor
+0x11C4	Full Moon
+0x11C5	Darkbeard
+0x11C6	4rrdZj786nkPP
+0x11C7	4E1QdqB3IhCjV
+0x11C8	RTXMode
+0x11C9	HakiClorEsp
+0x11CA	Farm Boss
+0x11CB	Dark-Dark
+0x11CC	DodgeNoCD
+0x11CD	3riJvaJL1Nn5cn
+0x11CE	9rvD7hcFbdqy
+0x11CF	ufIyPYYKsIaJI
+0x11D0	FarmLevel
+0x11D1	Data Ping
+0x11D5	rad
+0x11D7	4Dw8zGud7wqBt
+0x11D8	1lkobg9ZyxwlWD
+0x11DC	3c0hjoEKX0a991
+0x11E0	FlowerESP
+0x11E1	Flintlock
+0x11E4	1dPTsQybAVOZ0D
+0x11E5	[^%w_]
+0x11EB	3hJo6lYCcglGEH
+0x11F3	2otHdMAuYYCsJ
+0x11FF	2g0iTIO37SqH5
+0x1209	t3WgPnG23Xvi8z
+0x120E	6lapD0NGEDjSH
+0x1210	6cUqGwQZDPvJF
+0x1211	RFCraft
+0x1212	r2LjxXYglNzren
+0x1213	QuestGui
+0x1214	r8PN2lRF9BgSo0
+0x1217	z9a8CbGMGSrl
+0x1218	4egfEoKwYs1jL
+0x121A	Praying
+0x121C	b
+0x1233	6nIeO81IwQrwM
+0x1236	Piranha
+0x1237	Pirates
+0x1238	PivotTo
+0x123C	6fMlciX7yY1Lx
+0x123F	Gravity-Gravity
+0x1245	u9uExOdYncfWT
+0x1248	Tushita
+0x124C	RQu0paBazNXawh
+0x124D	PMu1KnkqnyD8Ij
+0x124E	s2hyRu712qWFg
+0x1250	Trainee
+0x1251	Trophy1
+0x1252	Trophy3
+0x1253	Trophy2
+0x1254	Trophy4
+0x1255	Trophy5
+0x1260	PHUJf9bghHbu6A
+0x1263	Players
+0x1264	PlaceId
+0x1265	Placard
+0x1266	Plastic
+0x1267	Playing
+0x126B	RichSon
+0x126C	Remotes
+0x126D	Red Key
+0x126E	ResetPH
+0x126F	WSatquccLLn5J
+0x1270	Respawn
+0x1271	UYviZeC95jXNm
+0x1272	RedDoor
+0x1273	EasingDirection
+0x1274	u6YSZqgYJ05Y3
+0x1275	The Saw
+0x1276	Yellow
+0x127C	PsUdby9uhjkr16
+0x127E	Raiding
+0x127F	ToolTip
+0x1280	RanBone
+0x1281	RaceSky
+0x1282	WQJg8txglr3fU
+0x1283	TKhmc17jIz93oK
+0x1284	Touched
+0x128E	RE/RegisterHit
+0x128F	22oatAqaXFaGJ
+0x1292	GetBypassCFrame
+0x1296	TDBYQXuGDDu5Aq
+0x12A3	Texture
+0x12A4	Terrain
+0x12A9	Pirate Village
+0x12B4	Tu5y8jjoc32Xf3
+0x12B5	Ro5qgBaOG2gnHF
+0x12B7	455fNgYR9mSeV
+0x12BA	TyuMhkuqvYFkU8
+0x12BB	Posessed Mummy
+0x12BC	PuqwbibrG9YtUa
+0x12BD	Tushita + Yama
+0x12BE	SrXUe3fDiO6yx
+0x12C3	Training Dummy
+0x12C4	Trial of Water
+0x12C6	41Azx3vc9obYf
+0x12CB	Skill locked!
+0x12CC	UpBq4n29FD8fn
+0x12CD	TpDrago_Prehis
+0x12D3	PGB
+0x12D4	SpawnLocation
+0x12D5	SpHfCYcJBDQMd
+0x12D6	UwGeX0i6o58yJ
+0x12D7	false
+0x12D8	RcM1v8fvUxKIf3
+0x12D9	RlwlyrLNK25e8O
+0x12DA	673pYpIcWzOjm
+0x12DB	Spring-Spring
+0x12DC	Spirit-Spirit
+0x12DD	Sweet Chalice
+0x12DE	TikvReGuo2Ebqc
+0x12DF	Remove Sky Fog
+0x12E0	Swordsman Hat
+0x12E1	Th1aligRwv1zDT
+0x12E2	Remove Hit VFX
+0x12E3	Spider-Spider
+0x12E4	UDtZNUhsjgTvm
+0x12E5	ShEyb9rd4PDTI
+0x12E6	SvfND9iqenQDh
+0x12E7	Ship Deckhand
+0x12E8	Ship Engineer
+0x12E9	ToEPFEHaBqSUGs
+0x12EA	ShdcZmWZG0JTy
+0x12EB	TbKCwtpTAMZyNB
+0x12EC	Shadow-Shadow
+0x12EF	floor
+0x12F0	SunRaysEffect
+0x12F1	StYlqizlpAEe3
+0x12F2	RaceV4Progress
+0x12F3	Raids Dungeons
+0x12F8	TAP
+0x12F9	StrawHatMaine
+0x12FA	Snow Mountain
+0x12FB	UmTCCTjsaNg0Z
+0x12FC	Sg8LFh6wT6Sa3
+0x12FD	Stats Upgrade
+0x12FE	Status Server
+0x1302	Smoke Admiral
+0x130F	Te8h67LeS2ocVO
+0x1313	Pos
+0x1314	Select Island
+0x1315	Temple of Time
+0x1316	TextYAlignment
+0x1317	Sea of Treats
+0x1318	SetSpawnPoint
+0x1319	Select Portal
+0x131A	Rod
+0x131B	Sealed Cavern
+0x131C	Select Weapon
+0x1327	Water Fighter
+0x1328	WaterWaveSize
+0x132E	TwF
+0x132F	keys
+0x1335	Quest Number : No Quest!!
+0x1337	Red
+0x1340	main
+0x1341	math
+0x1349	Top
+0x134A	Ray
+0x134B	Weapon World1
+0x135B	Legendary Sword Dealer 
+0x136B	OpenDoor
+0x1373	 ]
+0x137B	coroutine
+0x1385	T2L5vxnRBUjSyU
+0x1386	T2VH7IVPIIAXaz
+0x13B4	U50kH4lVocT1O
+0x13BB	W2YWCM72WpbPx
+0x13C3	U2qC1GIWDzqWy
+0x13C4	Buy Dual-Headed Blade
+0x13C5	Buy Refined Flintlock
+0x13CE	 M
+0x13CF	U00NVKkFVMqRU
+0x13D6	getTitles
+0x13E7	FindFirstChildOfClass
+0x13E8	DistanceFromCharacter
+0x13E9	Fighting Melee Styles
+0x13EA	%1,%2
+0x13EF	Lightning-Lightning
+0x13F1	W4GgXET9qgGAi
+0x13F8	GuitarPuzzleProgress
+0x1401	Look Moon + Auto V3
+0x1402	LocalizationService
+0x140D	qW9eSFnl63OlRR
+0x1418	MPos
+0x141E	uSEstWVyBzzw1r
+0x142D	vXgHzhntniVU0
+0x1436	tQodt3ioES7B8
+0x143A	qFT0EtJbfDgefa
+0x1442	qLHeUeggWgblQ4
+0x1446	MMon
+0x1448	Human
+0x1452	xZHnxhHjqV8Mk
+0x1454	GetConnectionEnemies
+0x1455	GetQuestPointFromNPC
+0x145D	xX2umlK5DVvDP
+0x145E	szELMBnD5X4tsV
+0x145F	sAHjIzrL9zeHFR
+0x1460	vR51QLJoYz5tL
+0x1466	tKTDCgBrPEeOA
+0x1467	vKVKNA2Ko0XjC
+0x146B	 
+
+0x146D	vKzShjLEFLBJ2
+0x146E	aQEoWMRTn3ou
+0x1479	vW6YBBQNon6zN
+0x147F	JobId
+0x1481	vHSPRlTgqO5gF
+0x1482	sEdsA8OcCgPiGc
+0x1487	Info
+0x1489	https://games.roblox.com/v1/games/%d/servers/Public?limit=%d
+0x1492	aSQLfEVo167u
+0x1493	aOThu4n7BBRG
+0x1494	aUE42fDVz01K
+0x1498	Auto Get CDK [ Last Quest ]
+0x1499	Auto Tween To Mirage Island
+0x149A	Auto Tween To Highest Point
+0x149B	Auto Teleport to Race Doors
+0x149C	vyLDLSasqTEIA
+0x149D	Auto Buy Chip [Devil Fruit]
+0x14A2	Kill
+0x14A3	Misc
+0x14A4	Hop to Lowest Pings Server
+0x14A5	Mink
+0x14A6	Icon
+0x14B0	_B
+0x14B1	2JAF7NR9zFR8UF
+0x14B4	Mobs
+0x14B5	Main
+0x14B6	Mob3
+0x14B7	Mob2
+0x14B8	tkJl4iLlKfYda
+0x14B9	4IC04tG0CIdScy
+0x14BA	IslandModel
+0x14BB	Isle Outlaw
+0x14BC	Accept Rainbow Quest Faster
+0x14C1	Explosion
+0x14C5	Change Transparency can see
+0x14C7	syn
+0x14CB	_G
+0x14CC	7UUFUmOIlTDWB
+0x14CD	Graveyard Island
+0x14CE	EquipTool
+0x14CF	7USVMckeq2atL
+0x14D0	Entity Sea Event
+0x14D1	AM
+0x14D3	Epic Bait
+0x14D6	uo5cmd66LNHfeY
+0x14DA	Mesh
+0x14DB	toilamvidamme
+0x14DC	7Tm3Prckoi0p3
+0x14E4	vtl8XCwR5rU7F
+0x14E6	5LE54OZPFvjQG
+0x14E7	xk6EvqQOHkw8S
+0x14E8	xq17QiJwyFBW8
+0x14E9	ug081C2tKr0Sdh
+0x14EE	Gunpowder
+0x14EF	arNSXkhnrcVj
+0x14F0	2rgrURzQYQzb67
+0x14F1	xl17t470MVYX0
+0x14F2	Esp Berry
+0x14F3	Esp Chest
+0x14F4	Esp Fruit
+0x14F7	Greybeard
+0x14F8	xjtd1h9lg4V5m
+0x14F9	EnablePvp
+0x14FA	InfAblities
+0x14FB	Information
+0x14FC	ve4WMgYFBbw7N
+0x14FE	sub
+0x1505	TPFloor1
+0x1506	TPFloor3
+0x1507	TPFloor2
+0x1508	TPFloor4
+0x1509	2w2zB8VAkrplhH
+0x150A	Gladiator
+0x150B	2i66nvAkQaPLHe
+0x150C	4vMsjjBnGLmHbP
+0x150D	vaZAH1pGe0T4Z
+0x1511	Buy Dungeon Chips [Devil Fruit]
+0x1512	xoqxmAN77Dfkk
+0x1514	Ectoplasm
+0x1515	Ice Admiral
+0x1516	2oGm4sgWu4VMPl
+0x1517	2hlxsckTEFNzh6
+0x151E	2aipVpeTgySglP
+0x151F	GetNearbyTargets
+0x1520	 M
+Health : 
+0x1521	GetMoonDirection
+0x1522	GetSeaBeastTrial
+0x1523	 Minute (m) 
+0x1524	sec
+0x1525	Good Bait
+0x1526	EatRemote
+0x1527	4tHkMmAhuVIfUB
+0x1528	Magma Ninja
+0x1529	MarinesCoat
+0x152A	MaterialMon
+0x152B	Magma-Magma
+0x152C	MarineSloop
+0x152D	2aeWfszD016OAN
+0x152E	GetServerTimeNow
+0x152F	MarineQuest
+0x1530	Game Time
+0x1531	5j3dGygDcih5M
+0x1532	4tqBvUvfjNTzJ6
+0x1537	5pcZGfacoyQL1
+0x153D	RF/Craft
+0x1540	aeybfzy5xxjL
+0x1543	4cOeJFnUvwZbnt
+0x1544	Progress
+0x1545	Prisoner
+0x1546	Prefully
+0x154A	GetTagged
+0x154B	GetFruits
+0x154C	GetQuests
+0x1555	s0lZhCDNxJxpEk
+0x1556	5n9u24r9824kC
+0x1557	5n5ZBcTNHebPF
+0x1569	s5UGxoi10IiT3U
+0x156F	7luyThIz044Hm
+0x1570	v8SLOpbemtx1R
+0x1572	Polkster
+0x1573	Position
+0x1574	Rotation
+0x1575	PosQBoss
+0x1576	Pure Red
+0x1577	PortalTP
+0x1578	7eved8W4X0iZi
+0x1579	Rounding
+0x157A	9cp2N5LF1HKwy
+0x157B	Trophies
+0x157C	TryLucky
+0x157D	Trainees
+0x1581	v1mWxW3R1ziFJ
+0x1582	v1iT9ZrTVA0Sj
+0x1584	Skypiea
+0x1585	UpTalon
+0x1589	UZXSCU98pjBmpG
+0x158C	Upgrade
+0x158D	v7Gpm2vT458Ep
+0x158E	TwFruits
+0x158F	ReLeader
+0x1595	SickMan
+0x1596	TwinHook
+0x1597	Relic123
+0x1598	ReeledIn
+0x159B	URFyZgsNqPj9rX
+0x15A5	x3oVebhFZ3wKn
+0x15A9	Rainbow1
+0x15AA	RaidsNpc
+0x15AB	23314Kg3sOJ3u4
+0x15AC	RaceMink
+0x15AD	RaceFish
+0x15AE	UJPK6YV9UKP2iW
+0x15AF	9esfLdBJg2iwZ
+0x15B0	State 0
+0x15B1	State 3
+0x15B2	State 2
+0x15B3	Snowman
+0x15B4	State 5
+0x15B5	State 4
+0x15B6	State 1
+0x15B7	SCLY0FXM1SgxSu
+0x15B8	482IXHOBYMQwXY
+0x15B9	v11oKwRAHuarY
+0x15BA	Unknown
+0x15BB	RandomFF
+0x15BC	StoredF
+0x15BD	Stepped
+0x15BF	SCpOnje9KoTabA
+0x15C6	_WorldOrigin
+0x15C7	ZZyc1pIsILUkP
+0x15C8	SDiJGfl45jz06k
+0x15CD	SetDesc
+0x15CE	TextSize
+0x15CF	Teleport
+0x15D0	TeamSelf
+0x15D1	SetTeam
+0x15D2	UAa0h9aXdMRa8c
+0x15D3	WTFzMqr9PYe8H4
+0x15D4	a6CPcosRWyKV
+0x15E0	25ZeRRpVdad0yH
+0x15E6	WF2E6AVXGeE8eQ
+0x15EA	623xMpjt3fEJBp
+0x15EB	AQlWrjXCZwK2
+0x15EC	UFhiIA5bZEdkN8
+0x15ED	UFxgAzWafwzEl3
+0x15F5	VCs4RC5ac5wiW
+0x15F7	Skylands Lower
+0x15F8	Skylands Upper
+0x15FC	XVnAxuvQ4LN9j
+0x15FD	_ChestTagged
+0x15FE	isnil
+0x15FF	ZHjpVgL5bPqwU
+0x1600	UpdateGameTime
+0x1601	Speed Fly Mode
+0x1602	XBtjpmDi0JR6G
+0x1608	VzLvum9Oqee7P
+0x160D	67Ivmb36tFRcJj
+0x160E	56UZ1d2sQv7wP
+0x160F	664pSf92PXxHnD
+0x1610	UIS
+0x1612	VG5tmc0kl85we
+0x1618	653BDZWM69vdYm
+0x1619	ZJAfnOyEaq6J0
+0x161B	SailBoat_Hydra
+0x161C	WugRgYiu3yQKFA
+0x161D	Xx6HXyFO4nRhL
+0x1622	CJXltGdOC2j0
+0x1623	XEDatV9fo8nBi
+0x1624	UnderwaterExit
+0x1627	Um4xNN78CXsjlj
+0x162B	ZCw8lkjbn5zNI
+0x1633	CIxu7X8Leake
+0x1637	ViTILJYFduJaN
+0x1638	UeVYeHq2Ee9ZKY
+0x1639	Sc1QQ6rB2jJlUq
+0x163C	ZAh5JAcqLg0Z1
+0x163D	CDfuMNg1NsR7
+0x163F	SelectMaterial
+0x1640	Serpent Hunter
+0x1641	Winter Warrior
+0x1642	SelectedIsland
+0x1643	Select Players
+0x1644	Sea Beast Soon
+0x1645	SellFishToggle
+0x1646	SevITZ0vBplpT9
+0x164A	UaDqP261feJL8o
+0x164F	Sky
+0x1650	Valkyrie Helm
+0x1651	WalkWater_Part
+0x1652	WaterWaveSpeed
+0x1659	AutoRipIngay
+0x165A	AutoFarmNear
+0x165B	AutoGetFruit
+0x165C	Auto_Tushita
+0x165D	Auto_Defense
+0x165E	AutoSellFish
+0x165F	AutoGetUsoap
+0x1660	Auto_Skypiea
+0x1661	Sit
+0x1662	AutoChipBeli
+0x1663	AutoFarmRaid
+0x1664	AutoFishSlap
+0x1665	AutoPhoenixF
+0x1666	ArenaTrainer
+0x1667	AutoMaterial
+0x1668	Prehistoric Island : True
+0x1669	Xl658gT6KICe4
+0x166A	load
+0x166B	Auto Defense
+0x166C	match
+0x166D	Auto Fishing
+0x166E	Auto Pole V1
+0x166F	Prehistoric Island Status
+0x1670	Auto Press W
+0x1671	Auto Piranha
+0x1676	WeaponDropdown
+0x1677	Ai81h1ga6YX4
+0x167D	CimMhrLdGKuz
+0x167E	CircleIsland
+0x167F	CitizenQuest
+0x1680	AcceptQuestC
+0x1681	AcceptQuestB
+0x1686	CheckPiranha
+0x1687	AbandonQuest
+0x1688	Chief Warden
+0x1689	ChlNldY6gVQ6
+0x168A	AoQa4KShjdi6
+0x168B	Zombie Island
+0x168C	AddParagraph
+0x168D	Abyssal Bait
+0x168F	Aox289W1bwYI
+0x1690	Coral Pirate
+0x1691	CameraShaker
+0x1692	Candy Pirate
+0x1693	Cake Princes
+0x1694	Caw1QbbBpJBx
+0x1695	ColorsDealer
+0x1697	Sec
+0x1698	Set
+0x1699	ZgzCdm6yY5m3l
+0x169A	Sea
+0x16A1	lava
+0x16AB	ClearOnFocus
+0x16BA	C
+0x16BB	E
+0x16C2	This metatable is locked.
+0x16C3	alreadyTeleported
+0x16C5	next
+0x16D3	U7mWz5O68CYTNf
+0x16DA	fudd10_v2
+0x16DB	arlthmetic
+0x16EC	OK Hub : Blox Fruit
+0x16EE	W2megW9dC0FGgY
+0x16F0	Teleport to Ancient Clock
+0x16F5	 Hour (h) 
+0x16F6	flowerEsp
+0x16FE	highlight
+0x16FF	V0sXgASwuKnvE
+0x1708	V7zZmyNanH5EB
+0x1724	A2ZGx4VzNNgs
+0x172C	Graphics / Haki Stats
+0x172D	C2pf9NPwTXDL
+0x1738	newcclosure
+0x173C	rbxassetid://7733960981
+0x173D	rbxassetid://7040410130
+0x173E	rbxassetid://7734053495
+0x173F	Z7xfPrwaWvN0h
+0x1740	rbxassetid://6031265976
+0x1762	OutlineTransparency
+0x1767	snaguine
+0x1771	NPCs
+0x1784	settings
+0x178F	xRqfJN3NVz8LgK
+0x179B	(%d+)
+0x17A0	__newindex
+0x17A1	__tostring
+0x17A2	__namecall
+0x17AC	vBQRDay6usey4z
+0x17AD	tDP2PgB34uF2FV
+0x17B3	xHjKnPt1pVLJNB
+0x17B4	dZ7hMGM1G7wD
+0x17BB	Image
+0x17BC	yUIxx114kynps
+0x17C1	 Bones
+0x17C7	5XM60DVwpPV5Vt
+0x17CC	Line
+0x17CD	Kill2
+0x17CE	Lv 4
+0x17CF	yJYlkTBxkKOZs
+0x17D0	Lv 5
+0x17D1	JULYUPDATE_RESET
+0x17D2	Lv 1
+0x17D3	vFXEhiLHKzYc8c
+0x17D4	Lv 2
+0x17D5	Lv 6
+0x17D6	Lv 3
+0x17D7	Lver
+0x17D9	yW7supnCOVhk3
+0x17DA	tqCIqCq7ufdh0N
+0x17DE	Logo
+0x17E0	Model
+0x17E1	bITV43qQFCy7
+0x17E2	xEnZANrByOy9re
+0x17E3	Magma
+0x17E4	dWPtrfwxcMPo
+0x17E5	Kaura
+0x17EB	tjfJFo9R20go5J
+0x17EC	tpNljky3bs9VWZ
+0x17ED	6ZWEu32j3k69M
+0x17F4	tweenKitShrine
+0x17FD	wyREajGIKARCZ
+0x17FE	rip_indra True Form
+0x17FF	xyGG8L0bZ2RZgP
+0x1803	Left
+0x1804	Melee
+0x1805	5RinjmqeZ80oNy
+0x1806	Neon
+0x1807	vtAVy8SoNZysBO
+0x1811	6J0MIomMhK4Qr
+0x1812	5L1oyreeG3pTSd
+0x1815	Name
+0x1818	dEGEMBa5ujB1
+0x1819	vmmINgNSDo5p35
+0x181A	AskKilledTikiBoss
+0x181B	AutoQuestComplete
+0x181C	AutoCraftVolcanic
+0x181D	AutoSelectDungeon
+0x181E	Auto_Rainbow_Haki
+0x181F	Auto_Def_DarkCoat
+0x1820	AutoStartLawRaids
+0x1821	FindPartOnRayWithIgnoreList
+0x1822	ADMINFIGHT
+0x1823	HumanoidRootPart
+0x1824	tlply4qxczE0xA
+0x1825	5HCjzCBG21Oa0O
+0x1826	Auto Tween to NPC
+0x1827	6H2Za04zEF3wB
+0x1828	Auto Random Bones
+0x1829	Auto Turn on Buso
+0x182A	Auto Spam Skill Z
+0x182B	Auto Skull Guitar
+0x182C	6O64HtiS6CfxS
+0x182D	Auto Warden Sword
+0x182E	Auto Black Spikey
+0x182F	Auto Swan Glasses
+0x1830	Auto ElectricClaw
+0x1831	Auto Collect Gear
+0x1832	Auto Look At Moon
+0x1833	wboS69purWvQF
+0x1834	waLNL3aOhnbL2
+0x1835	Auto Upgrade Mink
+0x1836	Auto Dojo Trainer
+0x1837	Moon : 4 / 8 [ Full Moon ]
+0x1838	Craft Dragonheart
+0x1839	Craft Dragonstorm
+0x183A	Craft T-Rex Skull
+0x183B	Creation-Creation
+0x183C	Craft SharkAnchor
+0x183D	Auto Terror Shark
+0x183E	du78Sd11xCC1
+0x183F	Library Key
+0x1840	ListServers
+0x1841	Lv Infinite
+0x1842	xnTdyKieS6NRrt
+0x1843	LibraryDoor
+0x1844	Light-Light
+0x1845	Auto Random Fruit
+0x1846	AutoBerryH
+0x1847	AutoPressW
+0x1848	AutoEcBoss
+0x1849	AutoUnHaki
+0x184A	AutoBigmom
+0x184B	Auto_Sword
+0x184C	Auto_Melee
+0x184D	Auto_Human
+0x184E	btHblCsOtomS
+0x184F	JumpPower
+0x1850	Attachment
+0x1851	LocalPlayer
+0x1852	CollectionService
+0x1853	NumberRange
+0x1854	CakePrinceSpawner
+0x1855	Lava Pirate
+0x1856	CaptureController
+0x1857	HornedMan
+0x1858	Castle On The Sea
+0x1859	Area2Quest
+0x185A	AutoTPGift
+0x185B	Area1Quest
+0x185C	AutoSkillZ
+0x185D	ColorShift_Bottom
+0x185E	AutoPoleV2
+0x185F	Hell's Messenger
+0x1860	bjq8PtKGktYJ
+0x1861	8Deu5hkDtasTg
+0x1862	beC3bkWPDLmX
+0x1863	blrX8xEJ7xYB
+0x1864	5wSBkuSrdEgXuv
+0x1865	UPGDrago
+0x1866	AutoLawKak
+0x1867	CanBypassTeleport
+0x1868	8BC5z7KuN3hiM
+0x1869	dcaRYeveOTUW
+0x186A	Aim Player
+0x186B	__call
+0x186C	__mode
+0x186D	AcceptAlly
+0x186E	RF/SubmarineWorkerSpeak
+0x186F	8IGWoJpGUj5av
+0x1870	Check Status Eyes
+0x1871	Auto Melee
+0x1872	Auto Shark
+0x1873	CheckShark
+0x1874	Heartbeat
+0x1875	AddSection
+0x1876	Characters
+0x1877	Nearest Aim
+0x1878	AddTextBox
+0x1879	ChildAdded
+0x187A	5hIM0xSpagfwiC
+0x187B	8ykUMD6VfSHFJ
+0x187C	Cake Guard
+0x187D	CanCollide
+0x187E	Cake Queen
+0x187F	Copy JobID
+0x1880	CakeQuest1
+0x1881	CakeQuest2
+0x1882	CurvedRing
+0x1883	LocationEsp
+0x1884	Auto Farm Dungeon
+0x1885	LocalScript
+0x1886	Highlight
+0x1887	7B9sNlWd9DD0eP
+0x1888	https://raw.githubusercontent.com/tlredz/Library/refs/heads/main/redz-V5-remake/main.luau
+0x1889	LeftControl
+0x188A	UI Scale
+0x188B	TravelToSubmergedIsland
+0x188C	Auto Farm Nearest
+0x188D	Auto Factory Raid
+0x188E	Auto Try Luck Gravestone
+0x188F	Auto Complete Trial Race
+0x1890	Auto Collect Dragon Eggs
+0x1891	Auto Haunted Crew Member
+0x1892	Auto Find Kitsune Island
+0x1893	Auto Collect Azure Ember
+0x1894	Auto Select Dungeon Chip
+0x1895	Auto Chest Bypass
+0x1896	tmNzKzDP7oYO78
+0x1897	ClickState
+0x1898	ClosetMons
+0x1899	ColorFloor
+0x189A	7iLhP9zYuPSNbF
+0x189B	5eVYzc3L3Ht02A
+0x189C	5eGobGQX9pikRB
+0x189D	ClaimQuest
+0x189F	dekYNXMoGioA
+0x18A0	deyzU8RC6KAt
+0x18A6	f
+0x18AF	SkyTrial
+0x18B0	Sky3Exit
+0x18B4	8oKxCy7q51F7W
+0x18B5	8nQSPfV4vLqiY
+0x18B7	UpdateOS
+0x18B8	Sparkles
+0x18C0	SwanCoat
+0x18C1	SwanRoom
+0x18C8	x9LW2LvlGKZo29
+0x18CD	Get Fruit In Inventory Below 1M
+0x18D2	Useskill
+0x18D3	Safemode
+0x18D4	Summoner
+0x18D5	SafeMode
+0x18D6	UnPortal
+0x18D7	SubTitle
+0x18DB	Status: 
+0x18DC	Snaguine
+0x18DD	TeleportToPlaceInstance
+0x18DE	StatsUpg
+0x18DF	Teleport to Ancient One
+0x18E0	Teleport To Dragon Dojo
+0x18E3	CFrame
+0x18E4	Axiore
+0x18E8	VWaXODmlHRlSoN
+0x18EE	SlashHit
+0x18F6	CDK_YM
+0x18F7	CDK_TS
+0x18F8	Segment2
+0x18F9	Segment5
+0x18FA	Segment6
+0x18FB	Segment8
+0x18FC	Segment9
+0x18FD	Segment1
+0x18FE	Visible
+0x18FF	Awaken
+0x1900	InfiniteObRange
+0x1901	Segment7
+0x1902	SelectDN
+0x1903	SellFish
+0x1904	Segment4
+0x1905	YXxt8qWD2mkDO
+0x1906	Segment3
+0x1907	Azarth
+0x1908	Vampire
+0x1909	Settings
+0x190A	SeaEvent
+0x190D	ZQuestProgress
+0x190F	b3e2Yn4nmyDC
+0x1910	Cyborg
+0x1911	Assets
+0x1916	XJan3ieJ6Yp4hq
+0x1918	RF/JobToolAbilities
+0x1919	b1L1QvT02j53
+0x191A	Angles
+0x191B	Kingdom of Rose
+0x191C	MirageIslandESP
+0x191D	%
+0x191E	Create
+0x191F	VCatgnuZF8E2yT
+0x1920	YWtOiEk1bZ6pb
+0x1921	78eNjDUMmXXle4
+0x1922	d0ZwKNlcEBjB
+0x1923	Kitsune-Kitsune
+0x1924	Angler
+0x192D	Vector3
+0x192E	Marine Fortress
+0x192F	Vector2
+0x1930	MasterAutoCandy
+0x1931	YNFwX7ECm8UY1
+0x1932	DYR0jcJHHSTs
+0x1933	ZTUtEHWkngL2HU
+0x1934	MasterAutoLevel
+0x1935	AimCam
+0x1936	Circle
+0x1937	Xz9WIeYMiEfuGw
+0x1938	Mammoth-Mammoth
+0x1939	YTc6y3w6IYt5j
+0x193E	CheckF
+0x193F	Chests
+0x1941	990ouFR47Yk4hr
+0x1943	YPDQt3LU09iGT
+0x1944	ZGnrw1ETI2PBoc
+0x1945	ZGcGcxsXI9qMga
+0x1946	ZLW3VJr79Mc5RR
+0x1947	CommF_
+0x1948	Cannon
+0x1949	Color3
+0x194A	Cursed
+0x194B	Camera
+0x194C	Cancel
+0x194D	Common
+0x194E	Tyrant of the Skies
+0x194F	Cousin
+0x1950	Turn on Full Bright
+0x1951	Combat
+0x1952	BMt2XOFdJR1v
+0x1953	BK1sMEtBxZXB
+0x1954	CakeSM
+0x1955	Config
+0x1956	VrtwarFD04JXsa
+0x1957	XDBO6yMVvNkOK6
+0x1958	Castle
+0x1959	BKJrdBzSDrPw
+0x195A	YEm9eVhnmHz2z
+0x195B	70PYuM1K8oMCIK
+0x195E	BCprsWGRa1o2
+0x195F	ZDdx06gIhtqlXE
+0x1960	BIutaMDtJt2z
+0x1967	BBKRyShRYpGa
+0x1968	DUT1Bky9kNHM
+0x1969	BBquHaiVw46R
+0x196A	Player Gui / Others
+0x196C	Center
+0x1971	http://www.roblox.com/asset/?id=9709150401
+0x1972	http://www.roblox.com/asset/?id=9709143733
+0x1973	http://www.roblox.com/asset/?id=9709149052
+0x1974	http://www.roblox.com/asset/?id=9709149431
+0x1975	http://www.roblox.com/asset/?id=9709150086
+0x1976	http://www.roblox.com/asset/?id=9709149680
+0x1977	http://www.roblox.com/asset/?id=9709139597
+0x1978	http://www.roblox.com/asset/?id=9709135895
+0x1979	XvtszZiw5npADp
+0x197D	Zr35nN63mj1QnC
+0x1983	XrmtX7WMTCR04O
+0x1984	TabelDevilFruitOpen
+0x1985	Tab Info And Status
+0x1986	Tab Mirage And Race
+0x1996	lower
+0x1998	XcUmuYgl1tsTdx
+0x19A0	VenomCrewQuest
+0x19A1	XhTfK7yyKiSS69
+0x19A7	BillboardGui
+0x19A9	Xbbz1FNeSaPA9Z
+0x19B1	You Are Lost!
+0x19B2	DyQcbzM6n46P
+0x19B9	BuyDeathStep
+0x19BA	BodyVelocity
+0x19BB	Bt9f1fmeyYWP
+0x19BC	Buy Godhuman
+0x19BD	YkSUY75kMWA3b
+0x19BE	Fx1CbfSL1y7B
+0x19BF	BossDropdown
+0x19C2	Dragon Talon
+0x19C3	Dragon Scale
+0x19C5	BgPrwlyPCBC3
+0x19C6	ZfVfUi2sQPnP3r
+0x19CA	mode
+0x19CB	Quad
+0x19CE	YeUdMNgtaYS2H
+0x19D5	FwMdsRbVhNTi
+0x19D6	DcYN2AVW5wgG
+0x19DD	DiamondChest
+0x19DE	FishmanTrial
+0x19DF	Demonic Soul
+0x19E0	Fishman Lord
+0x19E1	Demonic Wisp
+0x19E2	FishmanQuest
+0x19E3	BdBECSAanuyk
+0x19E4	Beast Hunter
+0x19E9	Fo8t3w6ln4nP
+0x19EF	Baking Staff
+0x19F0	Dojo Trainer
+0x19F1	FarmEliteHop
+0x19F2	BartiloQuest
+0x19F3	Farming Cake
+0x19F4	Farming Bone
+0x19F5	BaitDropdown
+0x19F6	FactoryRaids
+0x19F7	Domenic Soul
+0x19FA	FnN0VFmyhj4K
+0x1A0A	Zou
+0x1A1B	F
+0x1A3C	V6kWeyxFqTcohc
+0x1A3D	QuestYama_3
+0x1A3E	QuestYama_1
+0x1A3F	QuestYama_2
+0x1A40	QuestPlates
+0x1A41	QuestToggle
+0x1A42	Quake-Quake
+0x1A44	infEnergy
+0x1A45	Z3n0mweaMu6sIH
+0x1A48	Z27yS6hDXNR1xz
+0x1A4D	B9HLWUfvVXg2
+0x1A4E	V4brey6QxTNfor
+0x1A57	berriesEsp
+0x1A61	Z0scCs1KOfHJxE
+0x1A63	Z77UFUGvYicICh
+0x1A69	dayornight
+0x1A72	maxTorque
+0x1A7A	B6oaWsZjjmn6
+0x1A7C	Z5athb2M6X1ufi
+0x1A83	B5g8YRvQYW0K
+0x1A85	Hop to Lowest Players
+0x1A99	F0436gM1dB27
+0x1AA7	D7jT8JTxtCLX
+0x1AAF	wYcKfuzzNwf3PM
+0x1AB9	
+Normal Fruit Stock
+
+0x1ABE	tonumber
+0x1ABF	tostring
+0x1ADE	Mirage Island : True
+0x1ADF	Mirage Island Status
+0x1AE3	velocity
+0x1AF7	Light
+0x1B05	wE4qLxd62xCP1P
+0x1B06	bright
+0x1B09	LookM
+0x1B0A	Label
+0x1B0B	Lucky
+0x1B13	zUBAtcNYVnhv1
+0x1B18	CFrameSelectedZone
+0x1B27	yMXGzhiOqilLB9
+0x1B28	yzsV060BBRlHH7
+0x1B2B	bdrago
+0x1B2D	Night
+0x1B2F	Level
+0x1B38	wxiRIBEUrt6nbi
+0x1B46	AutoBuyFruitSniper
+0x1B47	AutoGetQuestBounty
+0x1B48	Auto_Electric_Claw
+0x1B49	AutoFarmGodChalice
+0x1B4A	AutoAttackRipIndra
+0x1B4B	Auto Unlocked Haki
+0x1B4C	Auto Quest Fishing
+0x1B4D	Auto Farm All Boss
+0x1B4E	Auto Tushita Sword
+0x1B4F	Auto Rengoku Sword
+0x1B50	AttachedAzureEmber
+0x1B51	Auto Dark Blade V3
+0x1B52	Auto Lei Accessory
+0x1B53	Auto Upgrade Human
+0x1B54	Auto Upgrade Angel
+0x1B55	Auto Dragon Hunter
+0x1B56	Auto Collect Fruit
+0x1B5D	BANEXPLOIT
+0x1B5E	zsDfQmHNaVc2m
+0x1B65	czmsVU3RRhKx
+0x1B66	9RnPldtLh4HVb
+0x1B67	gMQWsT4imx2S
+0x1B6B	AitSeaSkill_Custom
+0x1B6D	eMbO6GRjuu6q
+0x1B70	ex9a8CTsTE1G
+0x1B73	ChestEspAttachment
+0x1B74	Checking_AimStatus
+0x1B77	cFJeLJslnsfu
+0x1B78	Brightness
+0x1B79	Island_PT
+0x1B7A	IslandESP
+0x1B7B	gLOH3uBcXdNH
+0x1B7C	BuySharkmanKarate
+0x1B7D	BringEnemy
+0x1B7E	Buy Swordsman Hat
+0x1B7F	Buy Bizarre Rifle
+0x1B80	Buy Triple Katana
+0x1B81	Iron Mace
+0x1B82	ygobdq4oDV5Io2
+0x1B83	BrickColor
+0x1B84	6ClMzhvdKR50eB
+0x1B85	Musketeer Pirate
+0x1B86	Bring Mobs
+0x1B87	Cursed Dual Katana
+0x1B88	Buso/Aura Colours
+0x1B89	Buy Microchip Law
+0x1B8A	9HbfJjdB2zLyL
+0x1B8B	9UF1Ci4QE43AD
+0x1B8C	CastLineAtLocation
+0x1B8D	Dual-Headed Blade
+0x1B8E	6AAVrikDXM7bHm
+0x1B95	Ex
+0x1B96	Blizzard-Blizzard
+0x1BA0	DeepForestIsland2
+0x1BA4	ping
+0x1BA6	Buy Katana
+0x1BA7	Buy Musket
+0x1BA8	Military Soldier
+0x1BA9	Buy Cannon
+0x1BAA	BuyElectro
+0x1BAB	Boss Spawn
+0x1BAE	DropFruits
+0x1BAF	Dragon Egg
+0x1BB0	DragonClaw
+0x1BB1	FruitPrice
+0x1BB2	FruitStore
+0x1BB3	zgOWjCGLExsHo
+0x1BB4	Fruit Bowl
+0x1BB5	DracoTrial
+0x1BB6	zgcXv9XF3Bbp5
+0x1BB7	eknLZyNyzA1J
+0x1BB8	DragonRace
+0x1BB9	InstanceF
+0x1BBA	Indicator
+0x1BBB	Marine Commodore
+0x1BBC	MarineTreeIsland
+0x1BBD	FrostQuest
+0x1BBE	Farm Elite Hunter
+0x1BBF	rtxM
+0x1BC0	gjfOAUYDgl0K
+0x1BC1	Blox Fruit
+0x1BC2	Black Cape
+0x1BC3	BlurEffect
+0x1BC4	Increment
+0x1BC7	Spectate Select Players
+0x1BC8	Upgrade Races V2 And V3
+0x1BCA	FinishPart
+0x1BCB	Disconnect
+0x1BCC	FireServer
+0x1BCD	Death_King
+0x1BCE	FindMirage
+0x1BCF	BerryArray
+0x1BD0	Death Step
+0x1BD1	FishingNPC
+0x1BD2	DestroyHit
+0x1BD3	Mini Tusk
+0x1BD4	goQk6OqvXND7
+0x1BD5	ea9l0MpgJ8dD
+0x1BD6	gvbhBfnLqQkE
+0x1BD7	DisbleChat
+0x1BD8	Microchip
+0x1BD9	Killed : 
+0x1BDA	IceCastle
+0x1BDB	Kelp Bait
+0x1BDC	Dojo Quest
+0x1BDD	Dark Blade
+0x1BDE	FarmChestM
+0x1BDF	Dough King
+0x1BE0	FarmTyrant
+0x1BE1	BackTODoJo
+0x1BE2	FantasySky
+0x1BE3	Observation
+0x1BE4	FarmEliteH
+0x1BE5	Moon: 1/5
+0x1BE6	Magnitude
+0x1BE7	MaxHealth
+0x1BE8	Magma Ore
+0x1BE9	Moon: 4/5
+0x1BEA	Moon: 0/5
+0x1BEB	Moon: 2/5
+0x1BEC	Moon: 3/5
+0x1BED	Basic Bait
+0x1BEE	Kill Aura
+0x1BEF	Buy Dungeon Chips [Beli]
+0x1BF0	MinkTrial
+0x1BF7	Frozen Dimension : False
+0x1BFD	VFXLayer
+0x1C01	getmetatable
+0x1C02	getInventory
+0x1C0B	Mercenary
+0x1C13	Disable Leader Board GUI
+0x1C14	Defeat 50 Forest Pirates
+0x1C25	SUB2GAMERROBOT_EXP1
+0x1C28	Id
+0x1C31	y5kFCxw6RvShTN
+0x1C33	Valkyrie
+0x1C34	y22y58GIzRmvqb
+0x1C36	A community for OK Hub Users - official scripts, updates, and suport in one place.
+0x1C3A	z1Eex0vKVLV2i
+0x1C3D	k
+0x1C43	c1FBkyqTQ2AQ
+0x1C44	BringF
+0x1C4C	z7Y9RtmEI3wbW
+0x1C57	Location_Portal
+0x1C58	Lab Subordinate
+0x1C59	Velocity
+0x1C5B	YUa3AuYacKJUjq
+0x1C5C	:(%d*):
+0x1C5D	c7sdB4Ea7Xvu
+0x1C5F	c6TbRQS5CKZi
+0x1C60	Biting
+0x1C67	c3PlaFKaH5o8
+0x1C70	g2AwzscSsuBo
+0x1C72	Button
+0x1C7C	LeftClickRemote
+0x1C7D	LegendaryScroll
+0x1C7E	Leviathan Heart
+0x1C7F	LeviathanShield
+0x1C80	Leopard-Leopard
+0x1C81	Legendary Sword
+0x1C8A	Skull Guitar Quests
+0x1C8D	Bluxxy
+0x1C94	Auto Teleport Barista Cousin
+0x1C95	Diablo
+0x1C96	Dinghy
+0x1C97	Desert
+0x1C98	Defeat
+0x1C99	Auto Kill Player After Trial
+0x1C9A	Auto Find Prehistoric Island
+0x1C9B	GR9g1jCQ5ksg
+0x1C9C	YGQFviBnogZUmZ
+0x1C9D	Auto Start Prehistoric Event
+0x1C9E	Auto Patch Prehistoric Event
+0x1C9F	DevEsp
+0x1CA0	83A9u8lSBAO1ZF
+0x1CA1	BerryH
+0x1CA4	Ship Speed Modifier
+0x1CA7	Fudd10
+0x1CA8	FogEnd
+0x1CA9	Fuck U
+0x1CAA	Bandit
+0x1CAB	Banana
+0x1CAC	DoneT1
+0x1CAD	DoneT2
+0x1CAE	84TysiHAGpUGPw
+0x1CAF	Fajita
+0x1CB0	g4wsBD0kTYbh
+0x1CB1	DoneT3
+0x1CB2	Banner
+0x1CB3	g4Tgbpk9kdRw
+0x1CB6	GWVZGUBWVUsr
+0x1CB8	Aimbot Camera Closet Players
+0x1CC8	EOUe29BUBFHi
+0x1CD1	ENR8dX83KW9W
+0x1CD2	GNQes34S9FNS
+0x1CE2	Eykq7py9fMw5
+0x1CF5	Quest
+0x1CF6	Quake
+0x1CF7	month
+0x1CFD	Pray
+0x1D01	YeJCDHxWynCSEM
+0x1D19	Pipe
+0x1D1C	Gr2WMiHU0snU
+0x1D23	Qdata
+0x1D27	TRIPLEABUSE
+0x1D2A	Root
+0x1D2B	PosB
+0x1D2C	Part
+0x1D2D	Type
+0x1D31	TP Exit (1)
+0x1D32	TP Exit (2)
+0x1D33	TP Exit (3)
+0x1D34	TP Exit (4)
+0x1D35	Qname
+0x1D36	ElectricClaw
+0x1D46	Play
+0x1D4D	Quest Numbers : CDK done!!
+0x1D50	EayDbjIxxsFd
+0x1D61	Tool
+0x1D62	Race
+0x1D63	Task
+0x1D64	Rate
+0x1D65	Talk
+0x1D68	countryRegionCode
+0x1D6F	PrimaryPart
+0x1D70	Prehis_Find
+0x1D71	Prehistoric
+0x1D75	GetAttribute
+0x1D85	Team
+0x1D86	Text
+0x1D87	Test
+0x1D8C	PirateSloop
+0x1D94	PvpDisabled
+0x1D9D	Y6pZEFJOn8CKuc
+0x1D9E	Royal Squad
+0x1D9F	TushitaGate
+0x1DA6	Trade_Ember
+0x1DA7	TravelDress
+0x1DAE	Y4kCI082fTrZnZ
+0x1DB7	Items Law/Order Sword
+0x1DB9	PlayersList
+0x1DBA	Placeholder
+0x1DC1	TikiOutpost
+0x1DC2	Reef Bandit
+0x1DC3	Tide Keeper
+0x1DC4	getnamecallmethod
+0x1DC5	RemoteEvent
+0x1DC6	Reflectance
+0x1DC7	Tween Speed
+0x1DCB	TheGreatAce
+0x1DCC	Thunder God
+0x1DD4	Random_Auto
+0x1DD5	RaidSummon2
+0x1DD6	Tab Farming
+0x1DD7	Tab Setting
+0x1DD8	Tab Fishing
+0x1DDC	G3AbRn0G3MP0
+0x1DDD	G3QvsZKQwgDy
+0x1DE5	E2D1XFnSqNGK
+0x1DE6	E2W2ZAp5Betv
+0x1DEE	Instance Soru [ INF ]
+0x1DF2	
+
+0x1DF9	TextWrapped
+0x1DFA	TerrorShark
+0x1DFB	Terrorshark
+0x1E09	G7HNx15Ugfsr
+0x1E0A	Mirage Island : False
+0x1E0B	Kitsune Island Status
+0x1E0C	Kitsune Island : True
+0x1E19	LocalPlayer Settings
+0x1E1A	NotificationTemplate
+0x1E3C	Order
+0x1E3E	LegendarySwordDealer
+0x1E43	oofficialnoobie
+0x1E44	weaponSc
+0x1E45	Quest Numbers :
+0x1E47	zUwrEAu1iOosZZ
+0x1E57	Owner
+0x1E5D	concat
+0x1E60	pSats
+0x1E6E	zH6j5L1xNpDJNv
+0x1E72	Other
+0x1E74	hZPJbz7UDtOj
+0x1E75	FX
+0x1E79	cframe
+0x1E7E	F_
+0x1E7F	zzCx5BIFm7Nghg
+0x1E86	aQGPnrayLgEJX
+0x1E87	zzwPcz1DF44MXg
+0x1E91	9QDBi7rVAn4nKi
+0x1E99	ztjy1B4VFcjliR
+0x1E9A	zxu5H3fT4FHzzd
+0x1EA1	aVE6mxT6QmEQN
+0x1EA3	9PJtyGMJvvZrQ6
+0x1EA6	gmatch
+0x1EA7	Buy Fishman Karate
+0x1EA8	Buy Dual Flintlock
+0x1EA9	T-Rex-T-Rex
+0x1EAC	fH4TtRHicQyT
+0x1EAD	zjz7enniKEksqS
+0x1EAE	ExecuteFastAttack
+0x1EAF	Dragon Crew Archer
+0x1EB2	hHo8IE4Yk9pv
+0x1EB3	print
+0x1EB9	getdis
+0x1EBD	NOEXPLOIT
+0x1EC5	fzccCwGQiBTm
+0x1ECC	DepthOfFieldEffect
+0x1ECF	hLS2DUaAmgPI
+0x1ED2	9LRokkA6tulN6N
+0x1EDB	9ECnnhtL6Hzdka
+0x1EDC	Esp Mirage Island
+0x1EDD	Dangerous Prisoner
+0x1EE2	round
+0x1EEB	azQdA18ftdmAa
+0x1EED	zdQrbrICuU3CgL
+0x1EF7	Elite Progress : 
+0x1F00	9yWuy9OrNupqbT
+0x1F05	pcall
+0x1F06	axb4FiRVqf1pU
+0x1F07	Esp Player
+0x1F08	NoAimTeam
+0x1F09	Esp Island
+0x1F0A	Esp Flower
+0x1F0F	Locations
+0x1F10	hkB24SWlgjiZ
+0x1F11	Green Zone
+0x1F12	Great Tree
+0x1F13	Not Found
+0x1F14	hkSkG1AutKvT
+0x1F15	LongsWord
+0x1F16	hnHxgOhWCCGX
+0x1F17	pairs
+0x1F18	sort
+0x1F19	LoadFruit
+0x1F1A	Enable Fly
+0x1F1B	Love-Love
+0x1F20	jphExmYXpcHB
+0x1F21	fffk6tWhlA5U
+0x1F24	Ignore Same Teams
+0x1F2D	hb5DCZ1n25eN
+0x1F34	jbJf6PvpCrQo
+0x1F35	Leviathan
+0x1F37	Get player quests
+0x1F3B	seed
+0x1F3C	sea2
+0x1F3D	sea1
+0x1F3E	sea3
+0x1F46	NameQuest
+0x1F4C	AutoReceivePlayerQuest
+0x1F4D	Auto Kill Player Quest
+0x1F4E	Auto Mastery All Sword
+0x1F4F	Auto Turn on Spin  xyz
+0x1F50	Auto Trade Azure Ember
+0x1F51	Auto Buy Microchip Law
+0x1F62	GetPranked
+0x1F63	GetService
+0x1F64	GetPlayers
+0x1F65	GetObjects
+0x1F67	l
+0x1F70	Aimbot - Skills : True
+0x1F7F	z7ghvbQ5rj0cT7
+0x1F80	shouldTween
+0x1F81	z6TwFsfyQgUysP
+0x1F92	staffbattle
+0x1F94	z40CfiZfEhTdQ5
+0x1F9A	Eyes: 
+0x1F9D	n
+0x1FAA	GetWaterHeightAtLocation
+0x1FAF	setreadonly
+0x1FB9	FZlT36vVnNYr
+0x1FD1	a4OT1o2wpxZp0
+0x1FD2	EspPly
+0x1FDB	Engine
+0x1FDC	Energy
+0x1FE2	a0fmNmymq1qCu
+0x1FE8	AYTs763tCny0E
+0x1FEB	j0fg9KmsuZc2
+0x1FED	Effect
+0x1FEE	EliteQ
+0x1FEF	EliteH
+0x1FF1	TPNpc
+0x1FF4	Buy True Triple Katana Sword
+0x1FF9	FUxBg8zNV5Bi
+0x1FFB	AKFm91llt471m
+0x1FFC	VirtualInputManager
+0x2001	protectFunction
+0x2009	GoNPCs
+0x2015	HLhxTVdKJeL8
+0x201E	s8XXmk8ArYe
+0x2020	AU64ow1xABW8S
+0x2021	AA2JKNFsrhGWN
+0x2027	Price
+0x2029	CR0GqTt2vCSKb
+0x202D	GetCup
+0x203A	HMR43r5Eksuq
+0x203B	CGNdOMSZDfuGF
+0x2043	Hydra Leader
+0x2044	Hydra Island
+0x2045	Pipes
+0x2046	ACTS50uhHVXrK
+0x204D	JERtyvinzRMx
+0x204E	CDDIudzZyZOc7
+0x2054	requestEntrance
+0x2055	requestentrance
+0x2056	Rocks
+0x2057	Part3
+0x2058	Part4
+0x2059	Part6
+0x205A	Part8
+0x205E	Trail
+0x205F	AwakenedMoves
+0x2060	Train
+0x2067	Sky3
+0x2068	TpLab
+0x2069	TpPly
+0x206A	Ay6Y2YRw3TtM7
+0x206B	Up Y
+0x2070	CyborgTrainer
+0x2071	AutofindKitIs
+0x2072	Auto_DonAcces
+0x2073	AutoFarmChest
+0x2074	Auto_Cavender
+0x2075	AutoTridentW2
+0x2076	AutoHop_Dough
+0x2077	Auto Kill Mob
+0x2078	AutoHytHallow
+0x2079	Size
+0x207A	Title
+0x207B	AutoDeathStep
+0x207C	Right
+0x207D	CstlePos_Miti
+0x207E	AutoFarm_Bone
+0x207F	Swan
+0x2080	AutoEctoplasm
+0x2081	AutoDoughKing
+0x2082	Shop
+0x2083	AutoFarmCandy
+0x2084	Relic
+0x2085	Auto_Awakener
+0x2086	AutoHopServer
+0x2087	AutoHolyTorch
+0x2088	AutoChipFruit
+0x2089	Pearl
+0x208A	Prehistoric Island : False
+0x208B	Soru
+0x208C	Torso
+0x208D	Torch
+0x208E	Jp61sLABJau5
+0x208F	Sand
+0x2090	Range
+0x2091	HmpfpXF15TVF
+0x2092	Sure
+0x2093	Stop
+0x2094	Util
+0x2095	Aimbot Camera
+0x2096	Unit
+0x2097	HlIodhAEP6D2
+0x2098	Ah3T9XlydfmpT
+0x2099	Jllc6S1cyTNG
+0x209A	SEATROLLING
+0x209B	Accept Allies
+0x209C	Accept Quests
+0x209D	Auto Buy Bait
+0x209E	JibnxtqCzJEJ
+0x209F	HeadTeleport
+0x20A0	AdvanFruitEsp
+0x20A1	CheckFishCrew
+0x20A2	CheckSeaBeast
+0x20A3	CvwsdYY5h7aHG
+0x20A4	Choose Island
+0x20A5	Auto Yama CDK
+0x20A6	Auto Godhuman
+0x20A7	Cocoa Warrior
+0x20A8	CameraSubject
+0x20A9	CurrentCamera
+0x20AA	Collect_Ember
+0x20AB	CameraShakerR
+0x20AC	Auto Train V4
+0x20AD	Raids
+0x20AE	Auto Kill Law
+0x20AF	Aimbot Status
+0x20B0	CakeScientist
+0x20B1	Collect Berry
+0x20B6	fireclickdetector
+0x20B7	firetouchinterest
+0x20B8	Travel East Blue (World 1)
+0x20B9	Travel Dressrosa (World 2)
+0x20BA	Number Cursed dual katana quests
+0x20BB	CgO7R7mIdeE0P
+0x20C1	Wait
+0x20C2	ClickDetector
+0x20E1	fireflower
+0x20E2	UpgradeRace
+0x20E3	Spike-Spike
+0x20EB	Swan Pirate
+0x20EC	Sweet Thief
+0x20EE	getInventoryFruits
+0x20F5	SharkAnchor
+0x20FB	QuestBeta
+0x20FC	QuestHaze
+0x20FD	QuestNeta
+0x20FE	Soul Reaper
+0x20FF	SanguineArt
+0x2100	Sound-Sound
+0x2106	Starcodeheo
+0x2107	Snow Bandit
+0x2108	Snow Lurker
+0x2109	Teleport To Select Players
+0x210A	StorageName
+0x210B	Stats Value
+0x210C	Teleport to Temple of Time
+0x210D	Stock Fruit
+0x2110	io
+0x2111	Smoke-Smoke
+0x2122	Sea Soldier
+0x2123	Sea Chanter
+0x2124	Scrap Metal
+0x2125	ServerState
+0x2126	SelectFruit
+0x2127	SelectedRod
+0x2128	Select NPCs
+0x2129	Select Time
+0x212A	H7GvCCG1ObiT
+0x212B	SeaTerrorCC
+0x212C	Select Boss
+0x212D	Select Bait
+0x212E	Select Chip
+0x213B	C3xbnBDJjkIqQ
+0x213C	L9YXj3p1GXwD
+0x213D	id
+0x2158	J0RhP4WQpklE
+0x2159	Wenlocktoad
+0x215E	Open Title Selection
+0x2160	A6Dp7gmI1sFP9
+0x2169	Leather + Scrap Metal
+0x216A	J6BIvot6Ydp8
+0x216E	RF/DragonHunter
+0x2175	ProximityPrompt
+0x217B	C4zatQqJWuNNS
+0x217C	L4Qd7hWArrc5
+0x218F	*t
+0x2192	PiratePortQuest
+0x219A	Phoenix-Phoenix
+0x21A3	Pole (1st Form)
+0x21A4	Possessed Mummy
+0x21A5	Turn on Low CPU
+0x21A6	Pole (2nd Form)
+0x21A7	ParticleEmitter
+0x21AC	Travel - Portal
+0x21AD	TravelDressrosa
+0x21AE	Travel - Worlds
+0x21AF	Travel - Island
+0x21B0	Trials Quest V4
+0x21BE	format
+0x21C3	aJNMWarnHIzntM
+0x21C8	Reborn Skeleton
+0x21C9	Tiers V4 Status
+0x21D0	 Change
+0x21D3	dZsbMGRJC6KpH
+0x21DA	RaceClickAutov3
+0x21DB	RaceTransformed
+0x21DC	RaceClickAutov4
+0x21DD	Talk With Stone
+0x21E7	JSONDecode
+0x21E8	dQ0QKCRwUHJxv
+0x21E9	aNIY4h9fuptkc7
+0x21EA	%02i:%02i:%02i %s
+0x21F8	kJBg5xqcWtBk
+0x21FE	TeleportService
+0x2201	kJdWAY4bqafJ
+0x2209	iCi27TeGvLqS
+0x2210	EntranceTeleporter
+0x2214	dTAfb74ZIrzOv
+0x221C	bzofJXd3dmg4v
+0x2225	Removes slash and sword visual effects for better visibility
+0x2226	spawn
+0x2227	kGGfSMtK2G9t
+0x2228	auOee5WEqPwd0A
+0x2229	kGTymfEGKlW1
+0x222A	dGIsDwXd4veHl
+0x2231	ID
+0x2232	akDbmni14eosmQ
+0x223A	kC3JPLUbnBsu
+0x2240	type
+0x2249	true
+0x224B	under
+0x224C	iiTmSbgTetef
+0x224F	Moon : 5 / 8 [ Last Night ]
+0x2250	Moon : 3 / 8 [ Next Night ]
+0x2255	Hidden Key
+0x225C	 [ 
+0x225E	iuTe7Y2zi9ko
+0x225F	iu5qR9EzFBoZ
+0x2261	HeavenlyDimension
+0x2262	GetQuestDracoLevel
+0x2263	Heaven's Guardian
+0x2264	tick
+0x2265	vim1
+0x2266	vim2
+0x2267	krRJCfkLdjEc
+0x2268	Hop Server
+0x2269	bk4xKSrvUo4xL
+0x226A	Holy Torch
+0x226B	time
+0x226C	senth
+0x2277	task
+0x2278	kkjUhFJ8B1l0
+0x2280	kjjZ0Kc0WPQ3
+0x2283	__index
+0x2284	__debug
+0x2285	__pairs
+0x228C	Head Baker
+0x228D	In
+0x2297	- Error while retrieving data.
+
+0x229B	tent
+0x229C	kagkjWveF6ph
+0x229D	kotDTcMk4z8l
+0x22A8	bf35r48RMf5mu
+0x22AC	Buy Cyborg Race (2.5k)
+0x22AE	abs
+0x22AF	mgplgBRR8LC4
+0x22B5	DressrosaQuestProgress
+0x22B6	Frozen Dimension Event
+0x22B7	FrozenDimension Status
+0x22C1	meqZN9rkGdtY
+0x22D0	FindFirstChildWhichIsA
+0x22D7	tweenShrine
+0x22E3	BackgroundTransparency
+0x22E5	 : True
+0x22E6	 | 
+0x22FD	Q
+0x230A	CZLeHuZaK1AeBk
+0x230C	rip_indra
+0x230E	teleporting
+0x2320	Hingoi
+0x2327	Spy Leviathan : Already Done!!
+0x2329	AutoZou
+0x232A	AutoPvP
+0x232B	AutoSaw
+0x2330	RF/KitsuneStatuePray
+0x2331	Quest Number : Quest2
+0x2332	Jungle
+0x2333	Quest Number : Quest3
+0x2334	Quest Number : Quest4
+0x2335	CraftVM
+0x2336	RF/FruitCustomizerRF
+0x2337	AJfCAifBAYhXiK
+0x2338	RFJobsRemoteFunction
+0x2339	Quest Number : Quest1
+0x233B	Ambient
+0x233E	.
+0x233F	BZLAW1ONVLoxV
+0x2346	BZinCTrl3o2Kp
+0x2348	CVignIUtjOYax5
+0x2349	CVp3FzWsM6UTNX
+0x234A	CSCe4lTsJUOCsy
+0x234B	MZ2cFQUW1gda
+0x234E	Citizen
+0x234F	Actived
+0x2350	DYfLhvouyjzLj
+0x2352	MSR9exTOeiYw
+0x2356	Changed
+0x2357	Health
+0x2358	Adornee
+0x2359	MYaqD96tPUSm
+0x235A	KSubEyiJGESr
+0x235B	ChestTW
+0x235C	ChestBP
+0x235D	Helath
+0x235F	Context
+0x2360	Command
+0x2361	Cutlass
+0x2362	Connect
+0x2363	Content
+0x2364	IMYojwfvarJV
+0x2365	IK3bn5MBmnvv
+0x2368	Handle
+0x2369	Job ID
+0x236A	HakiSt
+0x236E	Travel Zou (World 3)
+0x2371	Agility
+0x2375	Uzoth
+0x2376	ILdvMsKHURU6
+0x2377	CCrFUZg9raAbNr
+0x2378	IC4tXgart5zU
+0x237E	ICx3mj7P11hz
+0x2384	Ceiling
+0x2388	MUFRVEHGQSTh
+0x238D	Jeremy
+0x2391	DNpmippI7OZix
+0x2399	UDim2
+0x239A	Spawn
+0x239C	AutoSerpentBow
+0x239D	Auto_God_Human
+0x239E	Auto_StartRaid
+0x239F	AutoRaidCastle
+0x23A0	AutoFarmIsland
+0x23A1	TabelDevilFruitStore
+0x23A2	Radioactive Material
+0x23A3	Sword
+0x23A4	MJS6TPX6ttl6
+0x23A5	Atwuf1iiPu1iuc
+0x23A6	Arctic Warrior
+0x23A7	IslandChunks
+0x23A8	CkQtQWn6OpgXWU
+0x23A9	Rain Fruits (Client)
+0x23AA	Auto Safe Mode
+0x23AB	MM0yhtUzF4BG
+0x23AC	FFxiXJt2D8JaX
+0x23AD	Shark
+0x23AE	Swamp
+0x23AF	DD03znIOTFwwt
+0x23B0	CpBanl36Y7K2q2
+0x23B1	FD6GWE17xLZYA
+0x23B2	Auto Farm Bone
+0x23B3	Auto Farm Boss
+0x23B4	Auto Sell Fish
+0x23B5	Auto Saw Sword
+0x23B6	Saber
+0x23B7	All Players : 
+0x23B8	Auto Swan Coat
+0x23B9	Bi7WBVJHJFbzc
+0x23BA	Auto Darkbeard
+0x23BB	Auto DeathStep
+0x23BC	Crafting Items
+0x23BD	Auto Sail Boat
+0x23BE	Urban
+0x23BF	Stone
+0x23C0	Stats
+0x23C1	Start
+0x23C2	State
+0x23C3	CithAsVaVL9z77
+0x23C4	Union
+0x23C5	Bird: Phoenix
+0x23C6	MDyeCa3QqJ4Y
+0x23C7	Auto Awakening
+0x23C8	Smoke
+0x23C9	CheckLeviathan
+0x23CA	CharacterAdded
+0x23CB	Small
+0x23CC	CbjbU3ZredxRes
+0x23CD	 - 
+0x23CE	StopI
+0x23CF	AbhpEVoPGwcfYI
+0x23D0	Ancient Zombie
+0x23D1	BuySuperhuman
+0x23D2	Cookie Crafter
+0x23D3	ColorShift_Top
+0x23D4	Cursed Captain
+0x23D5	Conjured Cocoa
+0x23D6	Buy Black Leg
+0x23D7	Buy Iron Mace
+0x23D8	Buy Soul Cane
+0x23D9	CDK
+0x23DA	MysticIsland
+0x23DB	Dragon Wizard
+0x23DC	Scale
+0x23DD	DtnsGoV3caknA
+0x23DE	BtqYHuN2iNVL5
+0x23DF	Buy Slingshot
+0x23E0	Buy Flintlock
+0x23E1	Sb6Kx
+0x23E2	CollectPresent
+0x23E3	White
+0x23E4	InvokeServer
+0x23E5	TRexSkull
+0x23E6	Input Job Id
+0x23E7	KtHNKukHLr1M
+0x23E8	InteriorLava
+0x23E9	Dragon-Dragon
+0x23EA	It9L00YTcvtk
+0x23EB	BtzGAzDb2VLLN
+0x23EC	BlastPressure
+0x23ED	FjiLBIZgXqb0G
+0x23EE	BiD57BdUH2gMc
+0x23EF	DcVe5mt6YRN9A
+0x23F0	Sloop
+0x23F1	DmdjEcKt8AXcm
+0x23F2	Cursed Captaim
+0x23F3	Convert_CFrame
+0x23F4	Carnivore Bait
+0x23F5	Buddha-Buddha
+0x23F6	DisbleLeaderB
+0x23F7	Desert Bandit
+0x23F8	At0
+0x23F9	DevilFruitESP
+0x23FA	CdWCljl9Rdln1B
+0x23FB	BerryEspPart_
+0x23FC	DisableHitVFX
+0x23FD	_tp
+0x23FE	Kilo Admiral
+0x23FF	Military Spy
+0x2400	FoXKdUZlB1su3
+0x2401	KillAuraFull
+0x2402	ProQuestProgress
+0x2403	IceSideQuest
+0x2404	RE/ShootGunEvent
+0x2405	DisblesNotify
+0x2406	BuyBaitToggle
+0x2407	FishingClient
+0x2408	Bartilo_Quest
+0x2409	FarmMastery_G
+0x240A	FarmEliteHunt
+0x240B	FarmMastery_S
+0x240C	Factory Staff
+0x240D	Forest Pirate
+0x240E	Dark Fragment
+0x240F	FountainQuest
+0x2410	Moon : 0 / 8
+0x2411	Mansion Cafe
+0x2412	Man3Pos_Miti
+0x2413	MaterialList
+0x2414	MnGjviXz9lMU
+0x2415	DamageCounter
+0x2416	Moon : 2 / 8
+0x2417	Moon : 7 / 8
+0x2418	Moon : 1 / 8
+0x2419	MarineQuest2
+0x241A	Farm Material
+0x241B	FishingToggle
+0x241C	Falcon-Falcon
+0x241D	BartiloPlates
+0x241E	MarineQuest3
+0x241F	Moon : 6 / 8
+0x2423	Adv
+0x242B	Cup
+0x242E	Prehis_DB
+0x242F	Prehis_DE
+0x2430	PurchaseRawFruit
+0x2431	Turn on RTX Mode
+0x2432	Turn on Ice Walk
+0x2433	PossibleHardcode
+0x2438	Md4tusOEPldZ
+0x2449	Pineapple
+0x244C	VirtualUser
+0x2455	Peanut President
+0x2456	Redeem All Codes
+0x245B	krazydares
+0x245C	Port Town
+0x245D	Particles
+0x245E	The Gorilla King
+0x245F	TurnSpeed
+0x2460	B96PrUcdmhyvX
+0x2461	A9BtUEpw4hy3he
+0x2462	Pain-Pain
+0x2464	TravelZou
+0x2465	TrussPart
+0x2466	A9khEmCA6WjjJE
+0x2467	C8Ujj9LHDJsXV2
+0x2468	Tab Local Player
+0x2477	kittgaming
+0x2478	PlayerGui
+0x2479	C1fPloi8qOQhIF
+0x247A	PlayerEsp
+0x247E	Quest Numbers : tushita quest 2
+0x247F	TintColor
+0x2480	RightHand
+0x2481	TweenInfo
+0x2482	VehicleSeat
+0x2483	Quest Numbers : tushita quest 1
+0x2484	Rip_Indra
+0x2485	Rendering
+0x2486	Venom-Venom
+0x2487	Time Zone
+0x2488	Rip Indra
+0x248A	maxPlayers
+0x248B	TeleportToTarget
+0x2492	RaidTimer
+0x2493	RaceHuman
+0x24AE	K4KVwUA5IV7t
+0x24AF	F0E3UD85gFB4u
+0x24B3	p
+0x24B7	TextLabel
+0x24B8	TerrorJaw
+0x24B9	TextureID
+0x24E9	r
+0x24F1	SweetChaliceNpc
+0x24F2	Swap Drago Race
+0x24FB	Sharkman Karate
+0x24FD	bZjs7fEo4Vtw5M
+0x2502	ipairs
+0x2503	Sub2UncleKizaru
+0x2504	Sub2CaptainMaui
+0x2505	SubmergedIsland
+0x250C	StopWhenChalice
+0x250D	Underwater City
+0x250E	Start Law Raids
+0x251D	briggt1
+0x2521	cPo8LN9W5EXUi
+0x2522	cPbqJGB2Wkv1U
+0x2523	bLsImJ7olAPkSk
+0x2527	insert
+0x2528	SelectStateHaki
+0x2529	Set Pirate Team
+0x252A	1
+0x252B	Set Marine Team
+0x252C	ServerStatsItem
+0x252D	cV9g08dga0Xjx
+0x2533	lZLnSqC0Z1hE
+0x2535	bVv1k3O1MZN8Ap
+0x2536	eS2QHqlI8vgjS
+0x253A	WaitForHumanoid
+0x253B	WaterBase-Plane
+0x253C	cSs6VICjwRkOI
+0x253E	lUPXi5sSqrSQ
+0x253F	lS6HuJGwXddu
+0x2543	l2
+0x2544	advanEsp
+0x2546	jTLqvXcUsLoM
+0x2547	eRu1s1w1o2xRC
+0x254A	bG1xA6KOIpngSA
+0x254B	https://discord.gg/HJbtKcHAw
+0x254C	l1
+0x254F	cKNdG1rZurjQv
+0x2550	lRJZxiD6QUSu
+0x255B	cC8BomYZSTFJ0
+0x2561	jJzQb1fgYYGQ
+0x2562	lIE7gkVo9lt8
+0x2563	nI2U50Jt9K3D
+0x2564	KITT_RESET
+0x2565	jI3jzzlGT4Fs
+0x2568	Hot and Cold (Hot)
+0x256C	gOUe4efMRpHR8
+0x256F	❌
+0x2573	eOj7IwQq9Sc8M
+0x2579	✅
+0x257E	cyRqxzmRObUY3
+0x2580	dyUWZ9eynYfavM
+0x2588	IsDisabled
+0x258F	gFcJnQ9VSOT5X
+0x2590	Island Boy
+0x2591	gETTVzOKNuOcs
+0x2592	tween
+0x2593	bri1ZuCDGpHuTR
+0x2594	dragoTpVolcano
+0x2595	eFNca1F6OPP4s
+0x25A2	table
+0x25A3	topos
+0x25A4	nBS8d5Y5j4MR
+0x25AE	__concat
+0x25AF	__ipairs
+0x25B6	bbIJ2i2OlxeAri
+0x25BB	/4
+0x25BD	collectFruits
+0x25C7	ntLWtdy3NMlh
+0x25CE	what
+0x25CF	ltg6lhrlfLtr
+0x25D0	Initialize
+0x25D3	Marine Lieutenant
+0x25D4	MaxLaunchDistance
+0x25D7	wait
+0x25D8	closestplayer
+0x25D9	ejHaqe02JlCz1
+0x25DA	ImpelQuest
+0x25DB	Lv
+0x25DC	warn
+0x25E3	cdMXgNky2x5Mi
+0x25EB	KilledBoss
+0x25EC	Ice Castle
+0x25ED	IceBossRen
+0x25EE	IceSpikes4
+0x25F4	god13825SJMSZ
+0x25F5	naFjg9InNVyt
+0x25F6	no7v12IbC4iJ
+0x25F7	lbwtWgulVpGI
+0x25F8	Meshes/bambootree
+0x25F9	CHANDLER
+0x25FC	year
+0x25FD	Mob Leader
+0x25FE	layandikit12
+0x25FF	MagmaQuest
+0x2600	MakeWindow
+0x2601	ABmethod
+0x2617	day
+0x2619	Instance Mink V3 [ INF ]
+0x2627	P
+0x2639	CDKQuest
+0x2642	Awakener
+0x2653	IsBoat
+0x2654	AutoKilo
+0x2655	AuraSkin
+0x2656	AutoPole
+0x2657	AutoHaki
+0x2658	Auto_Gun
+0x2659	AutoFMon
+0x265A	Auto Gun
+0x265B	Island
+0x265C	RF/JobsRemoteFunction
+0x265D	Anchored
+0x265E	Anti AFK
+0x265F	AutoKill
+0x2660	l93H6Th3OrwA
+0x2661	T
+0x2662	Animator
+0x2663	AskQuest
+0x2664	RE/TouchKitsuneStatue
+0x2665	AuraBoss
+0x266E	wenlocktoad
+0x2677	Bignews
+0x2678	Bisento
+0x2679	CitizenQ
+0x267B	DYh8wocWrEQYHy
+0x267F	c3Ff4aRGAdJkH
+0x2681	ChestEsp
+0x2682	Addealer
+0x2683	ChooseWP
+0x2684	AddPoint
+0x2685	ChestESP
+0x2686	CheckSea
+0x2687	BK21mGvkb5prZG
+0x2689	Dungeon
+0x268A	BuyItem
+0x268B	Callback
+0x268C	Contrast
+0x268D	BuyBoat
+0x268E	CakeLoaf
+0x268F	ColorEsp
+0x2690	BuyHaki
+0x2691	c47Idjml21TTC
+0x2692	DragoV3
+0x2693	InArea
+0x2694	DragoV1
+0x2695	Musket
+0x2696	Buy Ken
+0x2697	Turn on Walk on Water
+0x2698	BLNgySUaDSB91y
+0x2699	CanTouch
+0x269A	Cooldown
+0x269B	Continue
+0x269C	Catching
+0x269D	Buy Spy
+0x269E	P9tBOHii7mI8
+0x269F	Invite
+0x26A2	Skull Guitars / Misc
+0x26A3	Up Y When Low Health
+0x26A4	BlazeEM
+0x26A8	DVin4viV4LFOm0
+0x26AC	Auto Anti - Admin Join Server
+0x26AD	Diamond
+0x26AE	Default
+0x26AF	Destroy
+0x26B0	Deandre
+0x26B1	Fishman
+0x26B2	Defense
+0x26B3	LUWdSISOzly8
+0x26B4	FillCup
+0x26B5	BN60wziXzI3pq0
+0x26B6	Fishing
+0x26B7	Auto Relic Drago Trial [Beta]
+0x26B8	Tween to Drago Trials
+0x26B9	NZkFB41q9AE6
+0x26BB	NTZcfXmfInwx
+0x26C0	Bartilo
+0x26C1	Doughv2
+0x26C2	Farming
+0x26C4	LKCIBkQEGWPg
+0x26C5	NTw7UYP95Gpg
+0x26C8	Monkey
+0x26C9	Marine
+0x26CA	Katana
+0x26CB	Masgun
+0x26CC	NQdGgYtWjft1
+0x26CD	NQaf5qBEvZYz
+0x26CE	GIFTING_HOURS
+0x26CF	Molten
+0x26D0	MoveTo
+0x26D1	Models
+0x26D5	BTP
+0x26D6	ECHyANy8gT53U
+0x26DB	Flower1
+0x26DC	Flower2
+0x26DF	LHXtDnBUOQet
+0x26E0	GHODcj39Kah7S
+0x26E1	LCIK7et4qUEn
+0x26E2	EBlQgvOFhkqul
+0x26E7	NBkXtpF9FiJ5
+0x26E8	LDwIAtxNnH22
+0x26EA	SendMouseButtonEvent
+0x26EB	Settings / Configure
+0x26F1	LAN2o3EJ9jRV
+0x26F5	FsPKL5ZSFSPm6C
+0x26FA	LzcWQ3f1jyJU
+0x26FC	BuySanguineArt
+0x26FD	Dual Flintlock
+0x26FE	Buy DragonClaw
+0x26FF	Buy Superhuman
+0x2700	Buy Death Step
+0x2701	Buy Tomoe Ring
+0x2702	Buy Black Cape
+0x2703	Buy Ghoul Mask
+0x2704	ExtentsOffset
+0x2705	Frozen Village
+0x2706	DragonMobClear
+0x2707	Fragments shop
+0x2708	Buy Ghoul Race
+0x2709	Buy Draco Race
+0x270A	BuyDragonTalon
+0x270B	Fruits Options
+0x270C	NLMtcwMqyrGk
+0x270D	LrhDtuZgXsCV
+0x270E	Dm8KVHnFAXohT6
+0x270F	BggS6DH7G3Ft89
