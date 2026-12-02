@@ -244,7 +244,7 @@ Frame.Visible = false
 Frame.Size = UDim2.new(10, 1000000, 10, 100000)
 Frame.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
 Frame.ZIndex = 5
-Page:AddToggle("Black Screen [ L To toggle ]", {
+local BlackScreen = Page:AddToggle("Black Screen [ L To toggle ]", {
 	Stats = false,
 	callback = function(state, arg2)
 		if state then
@@ -259,6 +259,9 @@ Page:AddToggle("Black Screen [ L To toggle ]", {
 })
 local UserInputService = game:GetService("UserInputService")
 UserInputService.InputBegan:Connect(function(input, gameProcessed)
+	if input.KeyCode == Enum.KeyCode.L then
+		ChangeToggle(BlackScreen, not BlackScreen.value)
+	end
 end)
 Page:AddLabel("Name : " .. game.Players.LocalPlayer.Name)
 local Label = Page:AddLabel("full moon :")

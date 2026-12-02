@@ -4310,16 +4310,6 @@ upv0.Visible = (t2[1]).WhiteScreen
 -- [devirt] value LTable#140047732801728 in an expression (at 0:7)
 end
 
--- ==== proto 46 (207 bytes, 5 lines, static) ====
-do
-
-local v = ...
-if v.KeyCode == (t2[1]).Enum.KeyCode.L then
-	(t2[1]).ChangeToggle(upv0, not upv0[nil --[[ constant not decoded ]]])
-end
--- [devirt] value LTable#140047899480128 in an expression (at 0:12)
-end
-
 -- ==== proto 42 (197 bytes, 5 lines, static) ====
 do
 
@@ -4342,6 +4332,17 @@ do
 
 upv7[#upv7 + upv8] = { [upv0] = upv1, [upv2] = upv1, [upv3] = upv1, [upv4] = upv1, [upv5] = upv1, [upv6] = false }
 -- [devirt] value LTable#140402537886592 in an expression (at 0:40)
+end
+
+-- ==== proto 46 (181 bytes, 7 lines, live) ====
+do
+local v = ...
+
+if v.KeyCode == (t2[1]).Enum.KeyCode.L then
+	(t2[1]).ChangeToggle(upv0, not upv0.value)
+end
+
+-- [devirt] value LTable#139892345069184 in an expression (at 0:12)
 end
 
 -- ==== proto 33 (176 bytes, 4 lines, static) ====
